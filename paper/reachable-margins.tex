@@ -1,0 +1,123 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.84in,top=0.72in,bottom=0.75in]{geometry}
+\usepackage{amsmath,amssymb,graphicx}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}\linespread{1.07}\raggedbottom
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\newcommand{\head}[1]{\section*{#1}}
+\newcommand{\topic}[1]{\par\addvspace{8pt}\noindent\textbf{#1}\par\nobreak\vspace{1pt}\noindent\ignorespaces}
+\newcommand{\proof}{\emph{Proof.}\enspace}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\captext}[1]{\par{\small #1}\par}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries What can an activation patch tell us about a prompt?}\\[4pt]
+{\large Sharp bounds on behavioral failure at reachable hidden states}
+\end{center}
+\begin{center}
+\begin{minipage}{0.90\linewidth}
+\centering
+\textbf{\large Abstract}\par
+\smallskip
+Suppose a language model answers the same question differently when it is rephrased. If we copy one hidden activation from the second prompt into the first, can the resulting change explain why the model switched answers? The patch changes one part of the computation while the rest still comes from the first prompt. We show that two models can agree on every such patch effect and still prefer opposite answers on the second prompt. If we can bound the contribution of the remaining context and measure the model's preferences on a few prompts, we derive the tightest range of answer margins consistent with that evidence. We also characterize which prompts to measure to minimize worst-case error. In a Qwen2.5-1.5B pilot, a bound estimated on separate questions held for 11 of 12 atomic-number questions. The intervals contained all 22 withheld margins on those 11 questions and one of two on the remaining question. Every interval included zero, so none established which answer the model preferred.
+\end{minipage}
+\end{center}
+
+\head{1\quad A reachable donor can give the opposite answer}
+Qwen favored 47 over 48 for “What is the atomic number of silver?” Its correct-minus-incorrect answer margin was $+1.250$ logits. Rephrasing the question as “Which atomic number belongs to silver?” reversed the preference to $-0.500$. Yet copying the second prompt's block-14 final-token activation into the first \emph{increased} the margin to $+1.375$. Only that vector was exchanged. The other token positions and the recipient's positional information still fed the later blocks.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.93\linewidth]{silver.pdf}
+\par\smallskip\raggedright
+\captext{\textbf{Figure 1.} Silver under three forward passes. (a) Positive bars favor 47; the intact donor favors 48. (b) Replacing the site increases the margin by 0.125 logits. Replacing the remaining context then decreases it by 1.875. Those two changes sum to the full prompt effect of $-1.750$ logits.}
+\end{figure}
+
+The first two readings give a site effect of $+0.125$. The third shows that completing the change to the donor contributes $-1.875$, for a net change of $-1.750$. If an explanation reports only the site effect, what justifies its claim about the donor's preference? Direct evaluation supplies the answer. Our audit asks what the reported intervention evidence alone can establish about it.
+
+\topic{Prior work and reachability}Interchange interventions formalize activation replacement \cite{geiger}; attribution patching approximates its effect with gradients \cite{kramar}. Context interactions can change patch effects \cite{multi}. The ambiguity studied here persists even for additive readouts with no interaction. Prompt inversion and steering research already distinguishes natural activations from vectors that have no discrete preimage \cite{mishra}. Here every donor has a prompt witness. The motivating “Nemo point” is a target nominated for its isolation; neither isolation nor manifold structure is an assumption below.
+
+\topic{Observation model}Let $V$ be a finite family of bounded-length prompts for the same fact with the same options. At a fixed cut, $h_v$ is the selected site and $c_v$ contains all remaining downstream inputs, including masks and any cache. Write $m_v=F(h_v,c_v)$ for a deterministic scalar margin. Failure means $m_v<0$; zero is a tie. On a directed edit $e=(u,v)$, first exchange the selected site in recipient $u$, then replace the remaining context. The two changes add to the intact change:
+\[
+ p_e=F(h_v,c_u)-m_u,\qquad b_e=m_v-F(h_v,c_u),\qquad m_v-m_u=p_e+b_e .
+\]
+We retain $p_e$, the site geometry, bounds $|b_e|\le B_e$, and intact readings $y_a=m_a$ at anchors $a\in A$. Absolute patch scores and other intact readings are withheld during inference. This restriction tests an explanation's evidential sufficiency; it offers no saving in forward passes.
+
+\topic{A finite inversion check.}For a target $z$ the distance to its nearest allowed prompt is $\min_{v\in V}\|h_v-z\|$. In the silver example, take the midpoint of the third and fourth phrasings' block-14 states and restrict candidates to the first two. Their Euclidean distances to the midpoint were 9.615 and 9.038 residual units. The second phrasing is therefore the exact nearest witness in this two-prompt family. It also tied for the smallest nearest-neighbor distance among all four phrasings. This post hoc illustration supplies a reachable error without establishing that the donor is isolated or that rarity caused the error.
+
+
+\head{2\quad Which intact margins are compatible with a patch graph?}
+\topic{Lemma 1 (sensitivity along a reachable edit).}Let $s=h_v-h_u$, $a_e=D_hF(h_u,c_u)[s]$, and let the site gradient be $K_u$-Lipschitz from a chosen norm to its dual on the segment of the edit. Then $m_v\in m_u+a_e\pm (K_u\|s\|^2/2+B_e)$, where $\pm t$ denotes the interval of radius $t$. \proof Integrate the directional derivative along the segment. Its deviation at fraction $t$ from the initial derivative is bounded by $tK_u\|s\|^2$; add the bound on $b_e$. Minimizing the lower and upper endpoints over a finite nonempty neighborhood bounds its smallest margin. A negative upper endpoint gives a specific failing donor. The derivative is tested on a witnessed finite displacement; a gradient direction alone supplies no prompt.
+
+\topic{Proposition 2 (invisible context effects).}Every within-context site contrast is invariant under $F(h,c)\mapsto F(h,c)+q(c)$ because the two offsets cancel. For finitely many distinct Euclidean contexts, disjoint smooth bumps centered at them interpolate arbitrary prescribed offsets; for tagged discrete contexts a lookup suffices. Thus site contrasts alone allow any intact margins in a class closed under these additions. Coincident contexts must receive the same offset.
+
+\emph{Attention example.} A two-token residual attention block has earlier vector $(0,c)$, last vector $(s,t)$, zero queries and keys, and no normalization or MLP. The last position averages the second coordinates; project that average onto $(2\gamma,0)$ and add the residual. A margin head with weights $(1,-\gamma)$ and bias one gives $F=1+s+\gamma c$. For prompts $(s,t,c)=(0,0,0),(1,0,1)$ the recipient margin and patch contrast both equal one. The donor margin is two for $\gamma=0$ and minus one for $\gamma=-3$. Both worlds agree on every site contrast, despite exact donor reachability.
+
+\topic{Theorem 3 (sharp margins and target risk).}For each observation add constraint arcs $u\to v$ and $v\to u$ of costs $p_e+B_e$ and $-p_e+B_e$. Keep parallel observations. Let $d$ be shortest-path cost. Assume underlying connectivity, finite bounds, nonempty anchors, a feasible potential matching the anchors, distinct contexts, and a contrast-realizing readout in a class closed under Proposition 2's offsets. The compatible margins are exactly the potentials $f$ satisfying the anchor readings and $|f_v-f_u-p_e|\le B_e$. Their simultaneous coordinatewise extremes are
+\[
+ L(v)=\max_{a\in A}\{y_a-d(v,a)\},\qquad U(v)=\min_{a\in A}\{y_a+d(a,v)\}.
+\]
+\proof Given any feasible $f$, add $q(c_v)=f_v-F(h_v,c_v)$ to the realizing readout. Its omitted effects obey the bounds. Necessity follows from the patch identity. Summing arc constraints along paths sandwiches every $f$ between $L$ and $U$. The triangle inequality gives $U(v)\le U(u)+w(u,v)$ and likewise for $L$ on each arc of cost $w$. Both match the anchors since $y_b-y_a\le d(a,b)$ and $d(a,a)=0$. Thus both are feasible, and convex interpolation attains all intermediate levels. On any nonempty target tube $T=\{v:\|h_v-z\|\le r\}$, continuity gives the sharp range $[\min_T L,\min_T U]$ for $\min_T m$. A negative upper endpoint forces a failing prompt. Sharpness concerns this observation class; the attention example does not realize all extremizers in a prescribed architecture.
+
+\topic{Proposition 4 (cycle floor).}Without anchors, the least feasible uniform budget is $B_*=\max_C |S(C)|/|C|$, with zero for an edgeless graph. Here $S(C)$ sums signed patch contrasts around a nonempty constraint cycle. \proof A cycle and its reverse cost $|C|B\pm S(C)$. All costs are nonnegative exactly at or above the claimed floor; shortest distances from an added zero-cost source then give a feasible potential \cite{dechter}. Closed walks decompose into simple cycles. The omitted effects must cancel patch circulation, so $B_*\le\max_e|b_e|$. A zero floor leaves context-only offsets invisible.
+
+\topic{Theorem 5 (minimax measurement design).}Fix contrasts, budgets and nonempty anchors $A$ before reading their values. With $\rho(u,v)=[d(u,v)+d(v,u)]/2$, worst-case absolute error at $v$, minimized over estimators, is $\min_{a\in A}\rho(a,v)$. Under maximum loss on a target set, maximize this radius over its vertices. \proof Each anchor bounds half the interval width by $\rho(a,v)$, so its midpoint achieves the upper bound. Fix $v$ and take $y_i=[d(v,i)-d(i,v)]/2$ on all vertices. Two triangle inequalities give $y_j-y_i\le d(i,j)$, so these readings are feasible. At $v$, Theorem 3 gives extrema $\pm\min_a\rho(a,v)$ with identical anchor readings. No estimator distinguishes them. Taking a worst target proves the joint result. Nonnegative cycle costs and triangle inequalities make $\rho$ a pseudometric. Choosing $k$ anchors thus minimizes a covering radius for this information model.
+
+\topic{Three-vertex example.}Measure edits $1\to2$, $2\to3$ and $1\to3$, each with patch contrast one and respective budgets $1,1,0$. The last edge fixes $m_3=m_1+1$. Intersecting the first two constraints gives $m_2-m_1\in[0,1]$. The shortest forward path from 1 to 2 costs one via 3; the return path costs zero directly. An anchor at 1 thus gives worst error $1/2$ at 2, half the error from using only the direct edge. With $m_1=-1/4$, either sign at 2 is compatible. As a numerical cross-check, three independent LP objectives per vertex (two conditional extrema and a common-anchor diameter) reproduced the formulas at 260 vertices on 50 seeded graphs to $10^{-8}$ absolute tolerance.
+
+
+\head{3\quad What do the patches explain in Qwen2.5-1.5B?}
+\topic{Setup.}We used the base checkpoint \cite{qwen}. An initial panel of six capital-city and six element-symbol questions reached ceiling: all four phrasings of each question favored the correct option. We then chose a harder panel comprising every element with atomic number 39 through 50 \cite{nist}. The foil was always the next integer. The correct option alternated between A and B across questions and stayed fixed across an item's four phrasings. We scored the next-token logit of the correct leading-space letter minus that of the other letter. The unit of analysis is a question with four phrasings; its twelve ordered nonself edits share endpoints.
+
+We copied the final prompt token's residual after block 14 or 28, using singleton batches, eager attention, BF16 and no cache. Logits were cast to FP32 before subtraction. Preliminary FP16 runs yielded nonfinite scores; unequal batch sizes also changed self-patch margins. We discarded both settings. All 192 self-patches in the retained runs exactly reproduced the recipient margin. After the last block (28), every transplant reproduced the donor margin: the next-token readout then depends only on the copied site.
+
+\topic{Does a middle-layer patch track the intact change?}The atomic panel yielded 21 positive margins, 26 negative margins and one tie. Six questions had both signs. At block 14 the median absolute site effect was 0.125 logits on each panel, compared with 0.625 for the intact edit. Median absolute omitted effects were 0.500 (initial) and 0.625 (atomic). Figure 2a shows the discrepancy across all edits. The median across questions of the item-specific cycle floor $B_*$ was 0.125 on each panel; the corresponding median of the \emph{actual} maximum omitted effect was 1.000 and 1.188. A small inconsistency among patches therefore gave little assurance about the context left behind.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.98\linewidth]{pilot-summary.pdf}
+\par\smallskip\raggedright
+\captext{\textbf{Figure 2.} (a) Each point is a directed edit at block 14 (144 per panel; repeats overlap). The vertical axis spans the observed patch contrasts on an expanded scale. All edits are shown; the axes use different scales. (b) Each line is an identified interval under the transferred budget; its dot is the observed intact margin. Each question has two unanchored templates, ordered by index from top to bottom. Molybdenum (red) violates the budget; the cross lies outside its interval. All 24 intervals include zero. Both panels use logit units.}
+\end{figure}
+
+\topic{Can the intervals determine which option wins?}We transferred the largest initial-panel $|b_e|$, 3.25, to each atomic edge. For each question we enumerated its six two-anchor sets and minimized the round-trip covering radius before reading the anchor margins (lexicographic tie-breaking). The budget held on every edge for 11 questions. As Theorem 3 requires, their intervals contained \textbf{22/22} withheld margins. On molybdenum the omitted effect reached 4.00. With anchors 1 and 3, both intervals were $[-3.500,2.125]$; the intact values were $-1.375$ and $+2.375$, giving \textbf{1/2} covered without a guarantee. Descriptive coverage was \textbf{23/24}. None of the 24 signs was resolved: an interval containing both signs admits either answer, even when it happens to contain the measured value.
+\topic{Did minimax anchor placement improve empirical recovery?}Theorem 5 optimizes over \emph{all} compatible readouts. Realized error is a different criterion. On the same 11 retrospectively budget-valid questions, mean per-question maximum absolute midpoint error was 0.670 logits for round-trip placement, 0.784 for Euclidean activation covering and 0.768 for uniform placement averaged over all six anchor pairs. Corresponding mean interval widths were 5.642, 5.869 and 5.774. On molybdenum two candidate pairs gave incompatible anchor readings and therefore no feasible interval. These small conditional comparisons do not establish out-of-sample superiority.
+
+
+
+\head{4\quad How much of the reversal survives an option swap?}
+The archived panels keep the letter assignment fixed across phrasings. A reversal within an item therefore demonstrates sensitivity to phrasing at that assignment, but leaves open whether the same contrast survives a change in answer order. Before collecting swapped outputs, we fixed the checkpoint, all 48 atomic prompts, the scoring rule and the reporting criteria. We exchanged only the two numbers following A and B. We first replayed every original prompt and recovered all 48 archived margins exactly. We then rescored the intact prompts, assigning the correct letter according to the new order.
+
+\begin{center}
+\begin{tabular}{lll@{\qquad}lll}
+\hline
+Element & Original & Swapped & Element & Original & Swapped\\ \hline
+Yttrium & \verb|++++| & \verb|++++| & Rhodium & \verb|----| & \verb|----|\\
+Zirconium & \verb|---+| & \verb|----| & Palladium & \verb|-0+-| & \verb|++++|\\
+Niobium & \verb|++++| & \verb|++++| & Silver & \verb|+-++| & \verb|++++|\\
+Molybdenum & \verb|---+| & \verb|+0--| & Cadmium & \verb|----| & \verb|----|\\
+Technetium & \verb|----| & \verb|----| & Indium & \verb|+---| & \verb|-0++|\\
+Ruthenium & \verb|+--+| & \verb|++-+| & Tin & \verb|++++| & \verb|0---|\\ \hline
+\end{tabular}
+\end{center}
+\captext{\textbf{Table 1.} Each string gives the intact margin signs for the same four phrasings in template order. A plus favors the correct atomic number, a minus favors the next integer, and zero denotes an exact tie.}
+
+Only three of the six originally mixed-sign questions remained mixed: molybdenum, ruthenium and indium. A question can still be mixed even if a \emph{different} wording becomes correct. Of the 18 unordered phrasing pairs with opposite original signs, five still had opposite signs after the swap; only two retained the original direction. For silver, all four swapped margins favored 47. The original three-pass measurement remains a witnessed causal discrepancy under its recorded format. It gives no basis for claiming that the second phrasing intrinsically elicits the wrong atomic number. The swap changes both letter assignment and numerical order; it cannot separate their effects.
+
+\topic{Did site information improve prediction?}With the first phrasing as sole anchor, 20 of 35 nontied remaining atomic prompts favored the foil. Average precision was 0.538 for within-item nearest-neighbor isolation and 0.891 using the anchor margin alone. Adding the site derivative to that margin gave 0.906; adding the exact patch gave 0.898. Paired 95\% percentile bootstrap intervals for improvements over the anchor, resampling 12 questions as units 10,000 times, were $[0.000,0.071]$ and $[-0.024,0.051]$. Neither excludes zero.
+
+\topic{Discussion and limitations.}Shortest-path closure is classical \cite{dechter}; extremal scalar extensions also have asymmetric Lipschitz precedents \cite{dan}. The causal step is to show that context offsets realize the entire graph-feasible set under the specified observations. Real transformer weights may impose additional constraints. A transferred tolerance has no distribution-free validity across tasks. Graph-level conformal calibration could yield marginal coverage for one new question if its score and the calibration questions' scores were exchangeable given a separately fitted scale \cite{lei}; the two panels here provide no such guarantee. Finally, a forced choice on one model measures a preference between two supplied answers. It gives no estimate of false assertions in free generation.
+
+\topic{Conclusion.}A donor prompt witnesses reachability; a patch measures the site's effect in one recipient. Inferring the intact preference also requires bounding the context left in place. For silver, that context accounts for the reversal. Across the atomic panel, the transferred bound identified no withheld sign.
+\begingroup\footnotesize
+\begin{thebibliography}{10}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}
+\bibitem{geiger} A. Geiger et al. Causal abstraction: A theoretical foundation for mechanistic interpretability. \emph{Journal of Machine Learning Research}, 26(83):1--64, 2025.
+\bibitem{kramar} J. Kramár, T. Lieberum, R. Shah, and N. Nanda. AtP*: An efficient and scalable method for localizing LLM behaviour to components. \emph{arXiv:2403.00745}, 2024.
+\bibitem{multi} S. Vaidyanathan, D. Arbour, A. Mueller, S. Niekum, and D. Jensen. The curse of multiple mediators: Hidden interaction effects in activation patching. \emph{arXiv:2606.27510}, 2026.
+\bibitem{mishra} A. Mishra, D. Khashabi, and A. Liu. Steered LLM activations are non-surjective. \emph{arXiv:2604.09839v2}, 2026.
+\bibitem{dechter} R. Dechter, I. Meiri, and J. Pearl. Temporal constraint networks. \emph{Artificial Intelligence}, 49:61--95, 1991.
+\bibitem{qwen} Qwen Team. Qwen2.5-1.5B. Base checkpoint and model card, Hugging Face. Revision recorded in the supplement.
+\bibitem{nist} National Institute of Standards and Technology. \emph{Periodic Table of the Elements}. NIST Physical Measurement Laboratory.
+\bibitem{dan} A. Daniilidis, T. M. Lê, and F. M. Venegas. Absolutely minimal semi-Lipschitz extensions. \emph{Calculus of Variations and Partial Differential Equations}, 64:301, 2025.
+\bibitem{lei} J. Lei, M. G'Sell, A. Rinaldo, R. J. Tibshirani, and L. Wasserman. Distribution-free predictive inference for regression. \emph{Journal of the American Statistical Association}, 2018.
+\end{thebibliography}\endgroup
+\end{document}

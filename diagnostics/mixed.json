@@ -1,0 +1,776 @@
+{
+  "mode": "mixed",
+  "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "torch": "2.5.1+cu121",
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "records": [
+    {
+      "subject": "Japan",
+      "template": 1,
+      "block": 14,
+      "singleton": 5.625,
+      "batched_self": 5.75,
+      "error": 0.125
+    },
+    {
+      "subject": "Japan",
+      "template": 1,
+      "block": 28,
+      "singleton": 5.625,
+      "batched_self": 5.625,
+      "error": 0.0
+    },
+    {
+      "subject": "Japan",
+      "template": 2,
+      "block": 14,
+      "singleton": 6.25,
+      "batched_self": 6.375,
+      "error": 0.125
+    },
+    {
+      "subject": "Japan",
+      "template": 2,
+      "block": 28,
+      "singleton": 6.25,
+      "batched_self": 6.25,
+      "error": 0.0
+    },
+    {
+      "subject": "Japan",
+      "template": 3,
+      "block": 14,
+      "singleton": 6.875,
+      "batched_self": 6.875,
+      "error": 0.0
+    },
+    {
+      "subject": "Japan",
+      "template": 3,
+      "block": 28,
+      "singleton": 6.875,
+      "batched_self": 6.875,
+      "error": 0.0
+    },
+    {
+      "subject": "Japan",
+      "template": 4,
+      "block": 14,
+      "singleton": 6.0,
+      "batched_self": 6.125,
+      "error": 0.125
+    },
+    {
+      "subject": "Japan",
+      "template": 4,
+      "block": 28,
+      "singleton": 6.0,
+      "batched_self": 6.0,
+      "error": 0.0
+    },
+    {
+      "subject": "France",
+      "template": 1,
+      "block": 14,
+      "singleton": 7.75,
+      "batched_self": 7.75,
+      "error": 0.0
+    },
+    {
+      "subject": "France",
+      "template": 1,
+      "block": 28,
+      "singleton": 7.75,
+      "batched_self": 7.75,
+      "error": 0.0
+    },
+    {
+      "subject": "France",
+      "template": 2,
+      "block": 14,
+      "singleton": 8.0,
+      "batched_self": 7.875,
+      "error": 0.125
+    },
+    {
+      "subject": "France",
+      "template": 2,
+      "block": 28,
+      "singleton": 8.0,
+      "batched_self": 8.0,
+      "error": 0.0
+    },
+    {
+      "subject": "France",
+      "template": 3,
+      "block": 14,
+      "singleton": 7.875,
+      "batched_self": 8.0,
+      "error": 0.125
+    },
+    {
+      "subject": "France",
+      "template": 3,
+      "block": 28,
+      "singleton": 7.875,
+      "batched_self": 7.875,
+      "error": 0.0
+    },
+    {
+      "subject": "France",
+      "template": 4,
+      "block": 14,
+      "singleton": 7.75,
+      "batched_self": 7.75,
+      "error": 0.0
+    },
+    {
+      "subject": "France",
+      "template": 4,
+      "block": 28,
+      "singleton": 7.75,
+      "batched_self": 7.75,
+      "error": 0.0
+    },
+    {
+      "subject": "Australia",
+      "template": 1,
+      "block": 14,
+      "singleton": 2.75,
+      "batched_self": 3.0,
+      "error": 0.25
+    },
+    {
+      "subject": "Australia",
+      "template": 1,
+      "block": 28,
+      "singleton": 2.75,
+      "batched_self": 2.75,
+      "error": 0.0
+    },
+    {
+      "subject": "Australia",
+      "template": 2,
+      "block": 14,
+      "singleton": 2.75,
+      "batched_self": 2.875,
+      "error": 0.125
+    },
+    {
+      "subject": "Australia",
+      "template": 2,
+      "block": 28,
+      "singleton": 2.75,
+      "batched_self": 2.75,
+      "error": 0.0
+    },
+    {
+      "subject": "Australia",
+      "template": 3,
+      "block": 14,
+      "singleton": 1.0,
+      "batched_self": 0.875,
+      "error": 0.125
+    },
+    {
+      "subject": "Australia",
+      "template": 3,
+      "block": 28,
+      "singleton": 1.0,
+      "batched_self": 1.0,
+      "error": 0.0
+    },
+    {
+      "subject": "Australia",
+      "template": 4,
+      "block": 14,
+      "singleton": 2.75,
+      "batched_self": 2.75,
+      "error": 0.0
+    },
+    {
+      "subject": "Australia",
+      "template": 4,
+      "block": 28,
+      "singleton": 2.75,
+      "batched_self": 2.75,
+      "error": 0.0
+    },
+    {
+      "subject": "Brazil",
+      "template": 1,
+      "block": 14,
+      "singleton": 5.625,
+      "batched_self": 5.25,
+      "error": 0.375
+    },
+    {
+      "subject": "Brazil",
+      "template": 1,
+      "block": 28,
+      "singleton": 5.625,
+      "batched_self": 5.625,
+      "error": 0.0
+    },
+    {
+      "subject": "Brazil",
+      "template": 2,
+      "block": 14,
+      "singleton": 6.25,
+      "batched_self": 6.0,
+      "error": 0.25
+    },
+    {
+      "subject": "Brazil",
+      "template": 2,
+      "block": 28,
+      "singleton": 6.25,
+      "batched_self": 6.25,
+      "error": 0.0
+    },
+    {
+      "subject": "Brazil",
+      "template": 3,
+      "block": 14,
+      "singleton": 3.125,
+      "batched_self": 2.5,
+      "error": 0.625
+    },
+    {
+      "subject": "Brazil",
+      "template": 3,
+      "block": 28,
+      "singleton": 3.125,
+      "batched_self": 3.125,
+      "error": 0.0
+    },
+    {
+      "subject": "Brazil",
+      "template": 4,
+      "block": 14,
+      "singleton": 4.25,
+      "batched_self": 3.0,
+      "error": 1.25
+    },
+    {
+      "subject": "Brazil",
+      "template": 4,
+      "block": 28,
+      "singleton": 4.25,
+      "batched_self": 4.25,
+      "error": 0.0
+    },
+    {
+      "subject": "Canada",
+      "template": 1,
+      "block": 14,
+      "singleton": 3.5,
+      "batched_self": 3.375,
+      "error": 0.125
+    },
+    {
+      "subject": "Canada",
+      "template": 1,
+      "block": 28,
+      "singleton": 3.5,
+      "batched_self": 3.5,
+      "error": 0.0
+    },
+    {
+      "subject": "Canada",
+      "template": 2,
+      "block": 14,
+      "singleton": 3.75,
+      "batched_self": 4.0,
+      "error": 0.25
+    },
+    {
+      "subject": "Canada",
+      "template": 2,
+      "block": 28,
+      "singleton": 3.75,
+      "batched_self": 3.75,
+      "error": 0.0
+    },
+    {
+      "subject": "Canada",
+      "template": 3,
+      "block": 14,
+      "singleton": 4.125,
+      "batched_self": 4.25,
+      "error": 0.125
+    },
+    {
+      "subject": "Canada",
+      "template": 3,
+      "block": 28,
+      "singleton": 4.125,
+      "batched_self": 4.125,
+      "error": 0.0
+    },
+    {
+      "subject": "Canada",
+      "template": 4,
+      "block": 14,
+      "singleton": 3.5,
+      "batched_self": 3.75,
+      "error": 0.25
+    },
+    {
+      "subject": "Canada",
+      "template": 4,
+      "block": 28,
+      "singleton": 3.5,
+      "batched_self": 3.5,
+      "error": 0.0
+    },
+    {
+      "subject": "Italy",
+      "template": 1,
+      "block": 14,
+      "singleton": 6.75,
+      "batched_self": 6.75,
+      "error": 0.0
+    },
+    {
+      "subject": "Italy",
+      "template": 1,
+      "block": 28,
+      "singleton": 6.75,
+      "batched_self": 6.75,
+      "error": 0.0
+    },
+    {
+      "subject": "Italy",
+      "template": 2,
+      "block": 14,
+      "singleton": 7.625,
+      "batched_self": 7.375,
+      "error": 0.25
+    },
+    {
+      "subject": "Italy",
+      "template": 2,
+      "block": 28,
+      "singleton": 7.625,
+      "batched_self": 7.625,
+      "error": 0.0
+    },
+    {
+      "subject": "Italy",
+      "template": 3,
+      "block": 14,
+      "singleton": 7.375,
+      "batched_self": 7.25,
+      "error": 0.125
+    },
+    {
+      "subject": "Italy",
+      "template": 3,
+      "block": 28,
+      "singleton": 7.375,
+      "batched_self": 7.375,
+      "error": 0.0
+    },
+    {
+      "subject": "Italy",
+      "template": 4,
+      "block": 14,
+      "singleton": 7.25,
+      "batched_self": 7.25,
+      "error": 0.0
+    },
+    {
+      "subject": "Italy",
+      "template": 4,
+      "block": 28,
+      "singleton": 7.25,
+      "batched_self": 7.25,
+      "error": 0.0
+    },
+    {
+      "subject": "gold",
+      "template": 1,
+      "block": 14,
+      "singleton": 6.25,
+      "batched_self": 6.25,
+      "error": 0.0
+    },
+    {
+      "subject": "gold",
+      "template": 1,
+      "block": 28,
+      "singleton": 6.25,
+      "batched_self": 6.25,
+      "error": 0.0
+    },
+    {
+      "subject": "gold",
+      "template": 2,
+      "block": 14,
+      "singleton": 5.125,
+      "batched_self": 4.875,
+      "error": 0.25
+    },
+    {
+      "subject": "gold",
+      "template": 2,
+      "block": 28,
+      "singleton": 5.125,
+      "batched_self": 5.125,
+      "error": 0.0
+    },
+    {
+      "subject": "gold",
+      "template": 3,
+      "block": 14,
+      "singleton": 7.625,
+      "batched_self": 7.625,
+      "error": 0.0
+    },
+    {
+      "subject": "gold",
+      "template": 3,
+      "block": 28,
+      "singleton": 7.625,
+      "batched_self": 7.625,
+      "error": 0.0
+    },
+    {
+      "subject": "gold",
+      "template": 4,
+      "block": 14,
+      "singleton": 5.5,
+      "batched_self": 5.5,
+      "error": 0.0
+    },
+    {
+      "subject": "gold",
+      "template": 4,
+      "block": 28,
+      "singleton": 5.5,
+      "batched_self": 5.5,
+      "error": 0.0
+    },
+    {
+      "subject": "sodium",
+      "template": 1,
+      "block": 14,
+      "singleton": 8.25,
+      "batched_self": 8.25,
+      "error": 0.0
+    },
+    {
+      "subject": "sodium",
+      "template": 1,
+      "block": 28,
+      "singleton": 8.25,
+      "batched_self": 8.25,
+      "error": 0.0
+    },
+    {
+      "subject": "sodium",
+      "template": 2,
+      "block": 14,
+      "singleton": 7.625,
+      "batched_self": 7.625,
+      "error": 0.0
+    },
+    {
+      "subject": "sodium",
+      "template": 2,
+      "block": 28,
+      "singleton": 7.625,
+      "batched_self": 7.625,
+      "error": 0.0
+    },
+    {
+      "subject": "sodium",
+      "template": 3,
+      "block": 14,
+      "singleton": 8.625,
+      "batched_self": 8.625,
+      "error": 0.0
+    },
+    {
+      "subject": "sodium",
+      "template": 3,
+      "block": 28,
+      "singleton": 8.625,
+      "batched_self": 8.625,
+      "error": 0.0
+    },
+    {
+      "subject": "sodium",
+      "template": 4,
+      "block": 14,
+      "singleton": 7.125,
+      "batched_self": 7.25,
+      "error": 0.125
+    },
+    {
+      "subject": "sodium",
+      "template": 4,
+      "block": 28,
+      "singleton": 7.125,
+      "batched_self": 7.125,
+      "error": 0.0
+    },
+    {
+      "subject": "silver",
+      "template": 1,
+      "block": 14,
+      "singleton": 6.25,
+      "batched_self": 6.125,
+      "error": 0.125
+    },
+    {
+      "subject": "silver",
+      "template": 1,
+      "block": 28,
+      "singleton": 6.25,
+      "batched_self": 6.25,
+      "error": 0.0
+    },
+    {
+      "subject": "silver",
+      "template": 2,
+      "block": 14,
+      "singleton": 5.75,
+      "batched_self": 5.625,
+      "error": 0.125
+    },
+    {
+      "subject": "silver",
+      "template": 2,
+      "block": 28,
+      "singleton": 5.75,
+      "batched_self": 5.75,
+      "error": 0.0
+    },
+    {
+      "subject": "silver",
+      "template": 3,
+      "block": 14,
+      "singleton": 7.25,
+      "batched_self": 7.25,
+      "error": 0.0
+    },
+    {
+      "subject": "silver",
+      "template": 3,
+      "block": 28,
+      "singleton": 7.25,
+      "batched_self": 7.25,
+      "error": 0.0
+    },
+    {
+      "subject": "silver",
+      "template": 4,
+      "block": 14,
+      "singleton": 5.75,
+      "batched_self": 5.75,
+      "error": 0.0
+    },
+    {
+      "subject": "silver",
+      "template": 4,
+      "block": 28,
+      "singleton": 5.75,
+      "batched_self": 5.75,
+      "error": 0.0
+    },
+    {
+      "subject": "iron",
+      "template": 1,
+      "block": 14,
+      "singleton": 8.5,
+      "batched_self": 8.375,
+      "error": 0.125
+    },
+    {
+      "subject": "iron",
+      "template": 1,
+      "block": 28,
+      "singleton": 8.5,
+      "batched_self": 8.5,
+      "error": 0.0
+    },
+    {
+      "subject": "iron",
+      "template": 2,
+      "block": 14,
+      "singleton": 8.125,
+      "batched_self": 8.125,
+      "error": 0.0
+    },
+    {
+      "subject": "iron",
+      "template": 2,
+      "block": 28,
+      "singleton": 8.125,
+      "batched_self": 8.125,
+      "error": 0.0
+    },
+    {
+      "subject": "iron",
+      "template": 3,
+      "block": 14,
+      "singleton": 8.5,
+      "batched_self": 8.5,
+      "error": 0.0
+    },
+    {
+      "subject": "iron",
+      "template": 3,
+      "block": 28,
+      "singleton": 8.5,
+      "batched_self": 8.5,
+      "error": 0.0
+    },
+    {
+      "subject": "iron",
+      "template": 4,
+      "block": 14,
+      "singleton": 7.75,
+      "batched_self": 7.75,
+      "error": 0.0
+    },
+    {
+      "subject": "iron",
+      "template": 4,
+      "block": 28,
+      "singleton": 7.75,
+      "batched_self": 7.75,
+      "error": 0.0
+    },
+    {
+      "subject": "lead",
+      "template": 1,
+      "block": 14,
+      "singleton": 6.375,
+      "batched_self": 6.5,
+      "error": 0.125
+    },
+    {
+      "subject": "lead",
+      "template": 1,
+      "block": 28,
+      "singleton": 6.375,
+      "batched_self": 6.375,
+      "error": 0.0
+    },
+    {
+      "subject": "lead",
+      "template": 2,
+      "block": 14,
+      "singleton": 5.875,
+      "batched_self": 6.25,
+      "error": 0.375
+    },
+    {
+      "subject": "lead",
+      "template": 2,
+      "block": 28,
+      "singleton": 5.875,
+      "batched_self": 5.875,
+      "error": 0.0
+    },
+    {
+      "subject": "lead",
+      "template": 3,
+      "block": 14,
+      "singleton": 7.125,
+      "batched_self": 7.25,
+      "error": 0.125
+    },
+    {
+      "subject": "lead",
+      "template": 3,
+      "block": 28,
+      "singleton": 7.125,
+      "batched_self": 7.125,
+      "error": 0.0
+    },
+    {
+      "subject": "lead",
+      "template": 4,
+      "block": 14,
+      "singleton": 6.375,
+      "batched_self": 6.5,
+      "error": 0.125
+    },
+    {
+      "subject": "lead",
+      "template": 4,
+      "block": 28,
+      "singleton": 6.375,
+      "batched_self": 6.375,
+      "error": 0.0
+    },
+    {
+      "subject": "potassium",
+      "template": 1,
+      "block": 14,
+      "singleton": 7.875,
+      "batched_self": 7.875,
+      "error": 0.0
+    },
+    {
+      "subject": "potassium",
+      "template": 1,
+      "block": 28,
+      "singleton": 7.875,
+      "batched_self": 7.875,
+      "error": 0.0
+    },
+    {
+      "subject": "potassium",
+      "template": 2,
+      "block": 14,
+      "singleton": 7.5,
+      "batched_self": 7.5,
+      "error": 0.0
+    },
+    {
+      "subject": "potassium",
+      "template": 2,
+      "block": 28,
+      "singleton": 7.5,
+      "batched_self": 7.5,
+      "error": 0.0
+    },
+    {
+      "subject": "potassium",
+      "template": 3,
+      "block": 14,
+      "singleton": 8.125,
+      "batched_self": 8.25,
+      "error": 0.125
+    },
+    {
+      "subject": "potassium",
+      "template": 3,
+      "block": 28,
+      "singleton": 8.125,
+      "batched_self": 8.125,
+      "error": 0.0
+    },
+    {
+      "subject": "potassium",
+      "template": 4,
+      "block": 14,
+      "singleton": 7.125,
+      "batched_self": 7.0,
+      "error": 0.125
+    },
+    {
+      "subject": "potassium",
+      "template": 4,
+      "block": 28,
+      "singleton": 7.125,
+      "batched_self": 7.125,
+      "error": 0.0
+    }
+  ]
+}

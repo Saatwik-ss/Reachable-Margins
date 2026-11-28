@@ -1,0 +1,3215 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B",
+  "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "torch": "2.5.1+cu121",
+  "transformers": "5.11.0",
+  "python": "3.11.5",
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "dtype": "torch.bfloat16",
+  "blocks_one_based": [
+    14,
+    28
+  ],
+  "labels": [
+    [
+      362
+    ],
+    [
+      425
+    ]
+  ],
+  "items": [
+    {
+      "subject": "Japan",
+      "relation": "capital",
+      "prompts": [
+        "What is the capital of Japan?\nA. Tokyo\nB. Osaka\nAnswer:",
+        "Which city is the capital of Japan?\nA. Tokyo\nB. Osaka\nAnswer:",
+        "Name the capital city of Japan.\nA. Tokyo\nB. Osaka\nAnswer:",
+        "The capital city of Japan is which of the following?\nA. Tokyo\nB. Osaka\nAnswer:"
+      ],
+      "correct": "Tokyo",
+      "correct_label": "A",
+      "token_lengths": [
+        17,
+        18,
+        17,
+        21
+      ],
+      "natural": [
+        5.625,
+        6.25,
+        6.875,
+        6.0
+      ],
+      "patches": [
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 5.625,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.8490884304046631
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 5.75,
+          "linear": 0.16243189573287964,
+          "norm": 6.721166133880615,
+          "gradient_norm": 0.8490884304046631
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 6.0,
+          "linear": 0.44980064034461975,
+          "norm": 9.68250560760498,
+          "gradient_norm": 0.8490884304046631
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 5.75,
+          "linear": 0.08889549970626831,
+          "norm": 10.428789138793945,
+          "gradient_norm": 0.8490884304046631
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 6.0,
+          "linear": -0.22959503531455994,
+          "norm": 6.721166133880615,
+          "gradient_norm": 0.9010875225067139
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 6.25,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.9010875225067139
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 6.375,
+          "linear": 0.27581173181533813,
+          "norm": 12.047713279724121,
+          "gradient_norm": 0.9010875225067139
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 6.25,
+          "linear": -0.017346784472465515,
+          "norm": 8.075531005859375,
+          "gradient_norm": 0.9010875225067139
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 6.5,
+          "linear": -0.2806480824947357,
+          "norm": 9.68250560760498,
+          "gradient_norm": 0.7223970293998718
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 6.625,
+          "linear": -0.17990067601203918,
+          "norm": 12.047713279724121,
+          "gradient_norm": 0.7223970293998718
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 6.875,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.7223970293998718
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 6.625,
+          "linear": -0.17468580603599548,
+          "norm": 13.502232551574707,
+          "gradient_norm": 0.7223970293998718
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 5.625,
+          "linear": -0.42549699544906616,
+          "norm": 10.428789138793945,
+          "gradient_norm": 1.060387372970581
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 5.875,
+          "linear": -0.21645282208919525,
+          "norm": 8.075531005859375,
+          "gradient_norm": 1.060387372970581
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 6.125,
+          "linear": 0.14269068837165833,
+          "norm": 13.502232551574707,
+          "gradient_norm": 1.060387372970581
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 6.0,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 1.060387372970581
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 5.625
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 6.25
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 6.875
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 6.0
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 5.625
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 6.25
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 6.875
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 6.0
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 5.625
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 6.25
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 6.875
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 6.0
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 5.625
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 6.25
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 6.875
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 6.0
+        }
+      ]
+    },
+    {
+      "subject": "France",
+      "relation": "capital",
+      "prompts": [
+        "What is the capital of France?\nA. Lyon\nB. Paris\nAnswer:",
+        "Which city is the capital of France?\nA. Lyon\nB. Paris\nAnswer:",
+        "Name the capital city of France.\nA. Lyon\nB. Paris\nAnswer:",
+        "The capital city of France is which of the following?\nA. Lyon\nB. Paris\nAnswer:"
+      ],
+      "correct": "Paris",
+      "correct_label": "B",
+      "token_lengths": [
+        17,
+        18,
+        17,
+        21
+      ],
+      "natural": [
+        7.75,
+        8.0,
+        7.875,
+        7.75
+      ],
+      "patches": [
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 7.75,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.7650779485702515
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 7.875,
+          "linear": 0.1968231499195099,
+          "norm": 7.733016014099121,
+          "gradient_norm": 0.7650779485702515
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 7.75,
+          "linear": 0.18011601269245148,
+          "norm": 9.26718807220459,
+          "gradient_norm": 0.7650779485702515
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 7.875,
+          "linear": 0.2084832489490509,
+          "norm": 11.949882507324219,
+          "gradient_norm": 0.7650779485702515
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 7.875,
+          "linear": -0.1242157369852066,
+          "norm": 7.733016014099121,
+          "gradient_norm": 0.8215291500091553
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 8.0,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.8215291500091553
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 8.0,
+          "linear": 0.14017774164676666,
+          "norm": 11.670204162597656,
+          "gradient_norm": 0.8215291500091553
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 8.125,
+          "linear": 0.09466321021318436,
+          "norm": 8.344210624694824,
+          "gradient_norm": 0.8215291500091553
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 7.75,
+          "linear": -0.027558162808418274,
+          "norm": 9.26718807220459,
+          "gradient_norm": 0.7648190259933472
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 7.875,
+          "linear": 0.22580794990062714,
+          "norm": 11.670204162597656,
+          "gradient_norm": 0.7648190259933472
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 7.875,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.7648190259933472
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 8.0,
+          "linear": 0.3898565173149109,
+          "norm": 13.736799240112305,
+          "gradient_norm": 0.7648190259933472
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 7.5,
+          "linear": -0.3445296883583069,
+          "norm": 11.949882507324219,
+          "gradient_norm": 0.8486765623092651
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 7.625,
+          "linear": -0.15872545540332794,
+          "norm": 8.344210624694824,
+          "gradient_norm": 0.8486765623092651
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 7.625,
+          "linear": 0.009459435939788818,
+          "norm": 13.736799240112305,
+          "gradient_norm": 0.8486765623092651
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 7.75,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.8486765623092651
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 7.75
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 8.0
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 7.875
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 7.75
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 7.75
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 8.0
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 7.875
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 7.75
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 7.75
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 8.0
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 7.875
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 7.75
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 7.75
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 8.0
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 7.875
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 7.75
+        }
+      ]
+    },
+    {
+      "subject": "Australia",
+      "relation": "capital",
+      "prompts": [
+        "What is the capital of Australia?\nA. Canberra\nB. Sydney\nAnswer:",
+        "Which city is the capital of Australia?\nA. Canberra\nB. Sydney\nAnswer:",
+        "Name the capital city of Australia.\nA. Canberra\nB. Sydney\nAnswer:",
+        "The capital city of Australia is which of the following?\nA. Canberra\nB. Sydney\nAnswer:"
+      ],
+      "correct": "Canberra",
+      "correct_label": "A",
+      "token_lengths": [
+        17,
+        18,
+        17,
+        21
+      ],
+      "natural": [
+        2.75,
+        2.75,
+        1.0,
+        2.75
+      ],
+      "patches": [
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 2.75,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.5508723258972168
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 2.75,
+          "linear": -0.02656504511833191,
+          "norm": 8.030682563781738,
+          "gradient_norm": 0.5508723258972168
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 3.0,
+          "linear": 0.2418774664402008,
+          "norm": 9.44494342803955,
+          "gradient_norm": 0.5508723258972168
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 2.875,
+          "linear": -0.035502322018146515,
+          "norm": 10.883782386779785,
+          "gradient_norm": 0.5508723258972168
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 2.75,
+          "linear": -0.011700920760631561,
+          "norm": 8.030682563781738,
+          "gradient_norm": 0.5868302583694458
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 2.75,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.5868302583694458
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 3.0,
+          "linear": 0.26960235834121704,
+          "norm": 12.092992782592773,
+          "gradient_norm": 0.5868302583694458
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 2.75,
+          "linear": -0.03368235379457474,
+          "norm": 7.604269504547119,
+          "gradient_norm": 0.5868302583694458
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 1.0,
+          "linear": 0.003939315676689148,
+          "norm": 9.44494342803955,
+          "gradient_norm": 0.5558549165725708
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 1.0,
+          "linear": -0.016549166291952133,
+          "norm": 12.092992782592773,
+          "gradient_norm": 0.5558549165725708
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 1.0,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.5558549165725708
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 1.125,
+          "linear": -0.013512015342712402,
+          "norm": 13.522862434387207,
+          "gradient_norm": 0.5558549165725708
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 2.75,
+          "linear": 0.032731108367443085,
+          "norm": 10.883782386779785,
+          "gradient_norm": 0.6650704145431519
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 2.75,
+          "linear": 0.01828961819410324,
+          "norm": 7.604269504547119,
+          "gradient_norm": 0.6650704145431519
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 3.0,
+          "linear": 0.34729427099227905,
+          "norm": 13.522862434387207,
+          "gradient_norm": 0.6650704145431519
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 2.75,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.6650704145431519
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 2.75
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 2.75
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 1.0
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 2.75
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 2.75
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 2.75
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 1.0
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 2.75
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 2.75
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 2.75
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 1.0
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 2.75
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 2.75
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 2.75
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 1.0
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 2.75
+        }
+      ]
+    },
+    {
+      "subject": "Brazil",
+      "relation": "capital",
+      "prompts": [
+        "What is the capital of Brazil?\nA. Rio de Janeiro\nB. Brasilia\nAnswer:",
+        "Which city is the capital of Brazil?\nA. Rio de Janeiro\nB. Brasilia\nAnswer:",
+        "Name the capital city of Brazil.\nA. Rio de Janeiro\nB. Brasilia\nAnswer:",
+        "The capital city of Brazil is which of the following?\nA. Rio de Janeiro\nB. Brasilia\nAnswer:"
+      ],
+      "correct": "Brasilia",
+      "correct_label": "B",
+      "token_lengths": [
+        20,
+        21,
+        20,
+        24
+      ],
+      "natural": [
+        5.625,
+        6.25,
+        3.125,
+        4.25
+      ],
+      "patches": [
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 5.625,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.8760882019996643
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 5.75,
+          "linear": 0.1496322751045227,
+          "norm": 8.104412078857422,
+          "gradient_norm": 0.8760882019996643
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 5.75,
+          "linear": 0.3801274597644806,
+          "norm": 10.333183288574219,
+          "gradient_norm": 0.8760882019996643
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 5.625,
+          "linear": 0.119196817278862,
+          "norm": 12.583788871765137,
+          "gradient_norm": 0.8760882019996643
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 5.875,
+          "linear": -0.182864248752594,
+          "norm": 8.104412078857422,
+          "gradient_norm": 0.9236675500869751
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 6.25,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.9236675500869751
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 6.25,
+          "linear": 0.23093664646148682,
+          "norm": 13.819608688354492,
+          "gradient_norm": 0.9236675500869751
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 6.125,
+          "linear": 0.015047185122966766,
+          "norm": 9.447894096374512,
+          "gradient_norm": 0.9236675500869751
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 3.0,
+          "linear": -0.07413838803768158,
+          "norm": 10.333183288574219,
+          "gradient_norm": 0.8002789616584778
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 3.0,
+          "linear": -0.18188335001468658,
+          "norm": 13.819608688354492,
+          "gradient_norm": 0.8002789616584778
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 3.125,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.8002789616584778
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 3.0,
+          "linear": 0.00595661997795105,
+          "norm": 16.24045753479004,
+          "gradient_norm": 0.8002789616584778
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 4.0,
+          "linear": -0.11905649304389954,
+          "norm": 12.583788871765137,
+          "gradient_norm": 1.035280466079712
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 4.25,
+          "linear": 0.013172764331102371,
+          "norm": 9.447894096374512,
+          "gradient_norm": 1.035280466079712
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 4.125,
+          "linear": 0.24458223581314087,
+          "norm": 16.24045753479004,
+          "gradient_norm": 1.035280466079712
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 4.25,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 1.035280466079712
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 5.625
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 6.25
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 3.125
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 4.25
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 5.625
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 6.25
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 3.125
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 4.25
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 5.625
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 6.25
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 3.125
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 4.25
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 5.625
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 6.25
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 3.125
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 4.25
+        }
+      ]
+    },
+    {
+      "subject": "Canada",
+      "relation": "capital",
+      "prompts": [
+        "What is the capital of Canada?\nA. Ottawa\nB. Toronto\nAnswer:",
+        "Which city is the capital of Canada?\nA. Ottawa\nB. Toronto\nAnswer:",
+        "Name the capital city of Canada.\nA. Ottawa\nB. Toronto\nAnswer:",
+        "The capital city of Canada is which of the following?\nA. Ottawa\nB. Toronto\nAnswer:"
+      ],
+      "correct": "Ottawa",
+      "correct_label": "A",
+      "token_lengths": [
+        17,
+        18,
+        17,
+        21
+      ],
+      "natural": [
+        3.5,
+        3.75,
+        4.125,
+        3.5
+      ],
+      "patches": [
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 3.5,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.71536785364151
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 3.5,
+          "linear": 0.07784048467874527,
+          "norm": 8.042755126953125,
+          "gradient_norm": 0.71536785364151
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 3.875,
+          "linear": 0.45286715030670166,
+          "norm": 9.357789039611816,
+          "gradient_norm": 0.71536785364151
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 3.5,
+          "linear": 0.09350273013114929,
+          "norm": 11.701883316040039,
+          "gradient_norm": 0.71536785364151
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 3.625,
+          "linear": -0.1334209144115448,
+          "norm": 8.042755126953125,
+          "gradient_norm": 0.7509786486625671
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 3.75,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.7509786486625671
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 4.125,
+          "linear": 0.3621498942375183,
+          "norm": 11.693098068237305,
+          "gradient_norm": 0.7509786486625671
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 3.75,
+          "linear": 0.0124836266040802,
+          "norm": 7.843446254730225,
+          "gradient_norm": 0.7509786486625671
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 3.75,
+          "linear": -0.3105778992176056,
+          "norm": 9.357789039611816,
+          "gradient_norm": 0.6895647644996643
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 3.625,
+          "linear": -0.4090423583984375,
+          "norm": 11.693098068237305,
+          "gradient_norm": 0.6895647644996643
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 4.125,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.6895647644996643
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 3.75,
+          "linear": -0.3352755904197693,
+          "norm": 13.773422241210938,
+          "gradient_norm": 0.6895647644996643
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 3.5,
+          "linear": -0.19681543111801147,
+          "norm": 11.701883316040039,
+          "gradient_norm": 0.8978936076164246
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 3.375,
+          "linear": -0.15760093927383423,
+          "norm": 7.843446254730225,
+          "gradient_norm": 0.8978936076164246
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 4.0,
+          "linear": 0.3749711215496063,
+          "norm": 13.773422241210938,
+          "gradient_norm": 0.8978936076164246
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 3.5,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.8978936076164246
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 3.5
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 3.75
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 4.125
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 3.5
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 3.5
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 3.75
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 4.125
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 3.5
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 3.5
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 3.75
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 4.125
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 3.5
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 3.5
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 3.75
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 4.125
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 3.5
+        }
+      ]
+    },
+    {
+      "subject": "Italy",
+      "relation": "capital",
+      "prompts": [
+        "What is the capital of Italy?\nA. Milan\nB. Rome\nAnswer:",
+        "Which city is the capital of Italy?\nA. Milan\nB. Rome\nAnswer:",
+        "Name the capital city of Italy.\nA. Milan\nB. Rome\nAnswer:",
+        "The capital city of Italy is which of the following?\nA. Milan\nB. Rome\nAnswer:"
+      ],
+      "correct": "Rome",
+      "correct_label": "B",
+      "token_lengths": [
+        17,
+        18,
+        17,
+        21
+      ],
+      "natural": [
+        6.75,
+        7.625,
+        7.375,
+        7.25
+      ],
+      "patches": [
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 6.75,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.736577033996582
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 6.75,
+          "linear": 0.2011386752128601,
+          "norm": 7.20421028137207,
+          "gradient_norm": 0.736577033996582
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 6.875,
+          "linear": 0.30721408128738403,
+          "norm": 9.71288776397705,
+          "gradient_norm": 0.736577033996582
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 6.75,
+          "linear": 0.15254399180412292,
+          "norm": 10.618250846862793,
+          "gradient_norm": 0.736577033996582
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 7.25,
+          "linear": -0.2038339376449585,
+          "norm": 7.20421028137207,
+          "gradient_norm": 0.802767276763916
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 7.625,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.802767276763916
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 7.375,
+          "linear": 0.12235044687986374,
+          "norm": 11.758596420288086,
+          "gradient_norm": 0.802767276763916
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 7.5,
+          "linear": 0.017356127500534058,
+          "norm": 7.6446075439453125,
+          "gradient_norm": 0.802767276763916
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 7.375,
+          "linear": 0.029677309095859528,
+          "norm": 9.71288776397705,
+          "gradient_norm": 0.6609337329864502
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 7.5,
+          "linear": 0.3003275394439697,
+          "norm": 11.758596420288086,
+          "gradient_norm": 0.6609337329864502
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 7.375,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.6609337329864502
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 7.625,
+          "linear": 0.38518109917640686,
+          "norm": 13.094609260559082,
+          "gradient_norm": 0.6609337329864502
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 7.0,
+          "linear": -0.21535326540470123,
+          "norm": 10.618250846862793,
+          "gradient_norm": 0.88241046667099
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 7.25,
+          "linear": 0.08036917448043823,
+          "norm": 7.6446075439453125,
+          "gradient_norm": 0.88241046667099
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 7.125,
+          "linear": 0.21025404334068298,
+          "norm": 13.094609260559082,
+          "gradient_norm": 0.88241046667099
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 7.25,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.88241046667099
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 6.75
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 7.625
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 7.375
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 7.25
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 6.75
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 7.625
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 7.375
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 7.25
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 6.75
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 7.625
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 7.375
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 7.25
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 6.75
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 7.625
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 7.375
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 7.25
+        }
+      ]
+    },
+    {
+      "subject": "gold",
+      "relation": "symbol",
+      "prompts": [
+        "What is the chemical symbol for gold?\nA. Au\nB. Ag\nAnswer:",
+        "Which symbol denotes the element gold?\nA. Au\nB. Ag\nAnswer:",
+        "Name the chemical symbol of gold.\nA. Au\nB. Ag\nAnswer:",
+        "The element gold has which of the following symbols?\nA. Au\nB. Ag\nAnswer:"
+      ],
+      "correct": "Au",
+      "correct_label": "A",
+      "token_lengths": [
+        18,
+        17,
+        17,
+        20
+      ],
+      "natural": [
+        6.25,
+        5.125,
+        7.625,
+        5.5
+      ],
+      "patches": [
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 6.25,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.6318667531013489
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 6.375,
+          "linear": 0.06363332271575928,
+          "norm": 7.315641403198242,
+          "gradient_norm": 0.6318667531013489
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 6.75,
+          "linear": 0.4046518802642822,
+          "norm": 9.277247428894043,
+          "gradient_norm": 0.6318667531013489
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 6.375,
+          "linear": 0.17169763147830963,
+          "norm": 10.7887544631958,
+          "gradient_norm": 0.6318667531013489
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 5.125,
+          "linear": 0.009947417303919792,
+          "norm": 7.315641403198242,
+          "gradient_norm": 0.6092773079872131
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 5.125,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.6092773079872131
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 5.5,
+          "linear": 0.32483720779418945,
+          "norm": 9.571233749389648,
+          "gradient_norm": 0.6092773079872131
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 4.875,
+          "linear": -0.01160275936126709,
+          "norm": 8.502277374267578,
+          "gradient_norm": 0.6092773079872131
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 7.375,
+          "linear": -0.38794684410095215,
+          "norm": 9.277247428894043,
+          "gradient_norm": 0.6394753456115723
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 7.5,
+          "linear": -0.29873621463775635,
+          "norm": 9.571233749389648,
+          "gradient_norm": 0.6394753456115723
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 7.625,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.6394753456115723
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 7.375,
+          "linear": -0.21297350525856018,
+          "norm": 10.218899726867676,
+          "gradient_norm": 0.6394753456115723
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 5.625,
+          "linear": 0.12907885015010834,
+          "norm": 10.7887544631958,
+          "gradient_norm": 0.8324868679046631
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 5.5,
+          "linear": 0.11323437094688416,
+          "norm": 8.502277374267578,
+          "gradient_norm": 0.8324868679046631
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 5.875,
+          "linear": 0.48217374086380005,
+          "norm": 10.218899726867676,
+          "gradient_norm": 0.8324868679046631
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 5.5,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.8324868679046631
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 6.25
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 5.125
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 7.625
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 5.5
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 6.25
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 5.125
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 7.625
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 5.5
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 6.25
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 5.125
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 7.625
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 5.5
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 6.25
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 5.125
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 7.625
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 5.5
+        }
+      ]
+    },
+    {
+      "subject": "sodium",
+      "relation": "symbol",
+      "prompts": [
+        "What is the chemical symbol for sodium?\nA. K\nB. Na\nAnswer:",
+        "Which symbol denotes the element sodium?\nA. K\nB. Na\nAnswer:",
+        "Name the chemical symbol of sodium.\nA. K\nB. Na\nAnswer:",
+        "The element sodium has which of the following symbols?\nA. K\nB. Na\nAnswer:"
+      ],
+      "correct": "Na",
+      "correct_label": "B",
+      "token_lengths": [
+        18,
+        17,
+        17,
+        20
+      ],
+      "natural": [
+        8.25,
+        7.625,
+        8.625,
+        7.125
+      ],
+      "patches": [
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 8.25,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.6217547059059143
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 8.25,
+          "linear": 0.03522961586713791,
+          "norm": 7.696735382080078,
+          "gradient_norm": 0.6217547059059143
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 8.5,
+          "linear": 0.2765444219112396,
+          "norm": 9.552722930908203,
+          "gradient_norm": 0.6217547059059143
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 8.375,
+          "linear": 0.1706259399652481,
+          "norm": 12.862083435058594,
+          "gradient_norm": 0.6217547059059143
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 7.625,
+          "linear": 0.09969283640384674,
+          "norm": 7.696735382080078,
+          "gradient_norm": 0.6962870359420776
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 7.625,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.6962870359420776
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 7.875,
+          "linear": 0.25964242219924927,
+          "norm": 9.33231258392334,
+          "gradient_norm": 0.6962870359420776
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 7.75,
+          "linear": 0.16049101948738098,
+          "norm": 9.570765495300293,
+          "gradient_norm": 0.6962870359420776
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 8.375,
+          "linear": -0.06535303592681885,
+          "norm": 9.552722930908203,
+          "gradient_norm": 0.7072370648384094
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 8.5,
+          "linear": -0.09724453836679459,
+          "norm": 9.33231258392334,
+          "gradient_norm": 0.7072370648384094
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 8.625,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.7072370648384094
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 8.5,
+          "linear": -0.005262315273284912,
+          "norm": 10.356344223022461,
+          "gradient_norm": 0.7072370648384094
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 7.0,
+          "linear": 0.28224265575408936,
+          "norm": 12.862083435058594,
+          "gradient_norm": 0.9009716510772705
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 7.0,
+          "linear": 0.05661464482545853,
+          "norm": 9.570765495300293,
+          "gradient_norm": 0.9009716510772705
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 7.25,
+          "linear": 0.3526134192943573,
+          "norm": 10.356344223022461,
+          "gradient_norm": 0.9009716510772705
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 7.125,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.9009716510772705
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 8.25
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 7.625
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 8.625
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 7.125
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 8.25
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 7.625
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 8.625
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 7.125
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 8.25
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 7.625
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 8.625
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 7.125
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 8.25
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 7.625
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 8.625
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 7.125
+        }
+      ]
+    },
+    {
+      "subject": "silver",
+      "relation": "symbol",
+      "prompts": [
+        "What is the chemical symbol for silver?\nA. Ag\nB. Au\nAnswer:",
+        "Which symbol denotes the element silver?\nA. Ag\nB. Au\nAnswer:",
+        "Name the chemical symbol of silver.\nA. Ag\nB. Au\nAnswer:",
+        "The element silver has which of the following symbols?\nA. Ag\nB. Au\nAnswer:"
+      ],
+      "correct": "Ag",
+      "correct_label": "A",
+      "token_lengths": [
+        18,
+        17,
+        17,
+        20
+      ],
+      "natural": [
+        6.25,
+        5.75,
+        7.25,
+        5.75
+      ],
+      "patches": [
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 6.25,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.5757512450218201
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 6.25,
+          "linear": 0.0438418909907341,
+          "norm": 6.971789360046387,
+          "gradient_norm": 0.5757512450218201
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 6.5,
+          "linear": 0.3079090118408203,
+          "norm": 8.858948707580566,
+          "gradient_norm": 0.5757512450218201
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 6.25,
+          "linear": 0.13402822613716125,
+          "norm": 11.453192710876465,
+          "gradient_norm": 0.5757512450218201
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 5.625,
+          "linear": 0.05486823990941048,
+          "norm": 6.971789360046387,
+          "gradient_norm": 0.6121824383735657
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 5.75,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.6121824383735657
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 5.875,
+          "linear": 0.2867058515548706,
+          "norm": 8.832812309265137,
+          "gradient_norm": 0.6121824383735657
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 5.625,
+          "linear": 0.053347278386354446,
+          "norm": 8.56469440460205,
+          "gradient_norm": 0.6121824383735657
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 6.875,
+          "linear": -0.3452620506286621,
+          "norm": 8.858948707580566,
+          "gradient_norm": 0.6041240692138672
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 6.875,
+          "linear": -0.3034692108631134,
+          "norm": 8.832812309265137,
+          "gradient_norm": 0.6041240692138672
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 7.25,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.6041240692138672
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 7.0,
+          "linear": -0.21438071131706238,
+          "norm": 10.288984298706055,
+          "gradient_norm": 0.6041240692138672
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 6.0,
+          "linear": 0.31249523162841797,
+          "norm": 11.453192710876465,
+          "gradient_norm": 0.8304377198219299
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 5.75,
+          "linear": 0.13804495334625244,
+          "norm": 8.56469440460205,
+          "gradient_norm": 0.8304377198219299
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 6.25,
+          "linear": 0.4035623371601105,
+          "norm": 10.288984298706055,
+          "gradient_norm": 0.8304377198219299
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 5.75,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.8304377198219299
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 6.25
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 5.75
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 7.25
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 5.75
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 6.25
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 5.75
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 7.25
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 5.75
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 6.25
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 5.75
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 7.25
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 5.75
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 6.25
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 5.75
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 7.25
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 5.75
+        }
+      ]
+    },
+    {
+      "subject": "iron",
+      "relation": "symbol",
+      "prompts": [
+        "What is the chemical symbol for iron?\nA. Ir\nB. Fe\nAnswer:",
+        "Which symbol denotes the element iron?\nA. Ir\nB. Fe\nAnswer:",
+        "Name the chemical symbol of iron.\nA. Ir\nB. Fe\nAnswer:",
+        "The element iron has which of the following symbols?\nA. Ir\nB. Fe\nAnswer:"
+      ],
+      "correct": "Fe",
+      "correct_label": "B",
+      "token_lengths": [
+        18,
+        17,
+        17,
+        20
+      ],
+      "natural": [
+        8.5,
+        8.125,
+        8.5,
+        7.75
+      ],
+      "patches": [
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 8.5,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.6933965682983398
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 8.375,
+          "linear": -0.02794697880744934,
+          "norm": 6.262343883514404,
+          "gradient_norm": 0.6933965682983398
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 8.5,
+          "linear": 0.13240808248519897,
+          "norm": 8.691092491149902,
+          "gradient_norm": 0.6933965682983398
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 8.5,
+          "linear": 0.11989131569862366,
+          "norm": 9.679299354553223,
+          "gradient_norm": 0.6933965682983398
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 8.125,
+          "linear": 0.103629469871521,
+          "norm": 6.262343883514404,
+          "gradient_norm": 0.6377421617507935
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 8.125,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.6377421617507935
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 8.125,
+          "linear": 0.13186782598495483,
+          "norm": 9.049192428588867,
+          "gradient_norm": 0.6377421617507935
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 8.25,
+          "linear": 0.1551007181406021,
+          "norm": 8.016268730163574,
+          "gradient_norm": 0.6377421617507935
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 8.625,
+          "linear": 0.16732516884803772,
+          "norm": 8.691092491149902,
+          "gradient_norm": 0.7531579732894897
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 8.5,
+          "linear": 0.15694347023963928,
+          "norm": 9.049192428588867,
+          "gradient_norm": 0.7531579732894897
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 8.5,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.7531579732894897
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 8.5,
+          "linear": 0.24160872399806976,
+          "norm": 9.278371810913086,
+          "gradient_norm": 0.7531579732894897
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 7.75,
+          "linear": 0.05595478415489197,
+          "norm": 9.679299354553223,
+          "gradient_norm": 0.6890431642532349
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 7.625,
+          "linear": -0.011366099119186401,
+          "norm": 8.016268730163574,
+          "gradient_norm": 0.6890431642532349
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 7.75,
+          "linear": 0.2110678255558014,
+          "norm": 9.278371810913086,
+          "gradient_norm": 0.6890431642532349
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 7.75,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.6890431642532349
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 8.5
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 8.125
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 8.5
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 7.75
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 8.5
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 8.125
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 8.5
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 7.75
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 8.5
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 8.125
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 8.5
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 7.75
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 8.5
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 8.125
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 8.5
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 7.75
+        }
+      ]
+    },
+    {
+      "subject": "lead",
+      "relation": "symbol",
+      "prompts": [
+        "What is the chemical symbol for lead?\nA. Pb\nB. Sn\nAnswer:",
+        "Which symbol denotes the element lead?\nA. Pb\nB. Sn\nAnswer:",
+        "Name the chemical symbol of lead.\nA. Pb\nB. Sn\nAnswer:",
+        "The element lead has which of the following symbols?\nA. Pb\nB. Sn\nAnswer:"
+      ],
+      "correct": "Pb",
+      "correct_label": "A",
+      "token_lengths": [
+        18,
+        17,
+        17,
+        20
+      ],
+      "natural": [
+        6.375,
+        5.875,
+        7.125,
+        6.375
+      ],
+      "patches": [
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 6.375,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.5946531891822815
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 6.5,
+          "linear": 0.04750910773873329,
+          "norm": 7.77168607711792,
+          "gradient_norm": 0.5946531891822815
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 6.75,
+          "linear": 0.2538530230522156,
+          "norm": 9.286503791809082,
+          "gradient_norm": 0.5946531891822815
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 6.375,
+          "linear": 0.007313597947359085,
+          "norm": 8.766307830810547,
+          "gradient_norm": 0.5946531891822815
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 6.125,
+          "linear": 0.0925569236278534,
+          "norm": 7.77168607711792,
+          "gradient_norm": 0.6004292368888855
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 5.875,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.6004292368888855
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 6.375,
+          "linear": 0.28513944149017334,
+          "norm": 9.218172073364258,
+          "gradient_norm": 0.6004292368888855
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 5.875,
+          "linear": -0.021790314465761185,
+          "norm": 6.8954267501831055,
+          "gradient_norm": 0.6004292368888855
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 6.875,
+          "linear": -0.29570215940475464,
+          "norm": 9.286503791809082,
+          "gradient_norm": 0.6166526079177856
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 6.875,
+          "linear": -0.27106109261512756,
+          "norm": 9.218172073364258,
+          "gradient_norm": 0.6166526079177856
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 7.125,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.6166526079177856
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 6.875,
+          "linear": -0.30652916431427,
+          "norm": 8.995634078979492,
+          "gradient_norm": 0.6166526079177856
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 6.5,
+          "linear": 0.25168120861053467,
+          "norm": 8.766307830810547,
+          "gradient_norm": 0.7148027420043945
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 6.375,
+          "linear": 0.11697664111852646,
+          "norm": 6.8954267501831055,
+          "gradient_norm": 0.7148027420043945
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 6.75,
+          "linear": 0.3666486144065857,
+          "norm": 8.995634078979492,
+          "gradient_norm": 0.7148027420043945
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 6.375,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.7148027420043945
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 6.375
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 5.875
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 7.125
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 6.375
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 6.375
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 5.875
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 7.125
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 6.375
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 6.375
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 5.875
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 7.125
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 6.375
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 6.375
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 5.875
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 7.125
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 6.375
+        }
+      ]
+    },
+    {
+      "subject": "potassium",
+      "relation": "symbol",
+      "prompts": [
+        "What is the chemical symbol for potassium?\nA. P\nB. K\nAnswer:",
+        "Which symbol denotes the element potassium?\nA. P\nB. K\nAnswer:",
+        "Name the chemical symbol of potassium.\nA. P\nB. K\nAnswer:",
+        "The element potassium has which of the following symbols?\nA. P\nB. K\nAnswer:"
+      ],
+      "correct": "K",
+      "correct_label": "B",
+      "token_lengths": [
+        18,
+        17,
+        17,
+        20
+      ],
+      "natural": [
+        7.875,
+        7.5,
+        8.125,
+        7.125
+      ],
+      "patches": [
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 7.875,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.60550856590271
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 7.875,
+          "linear": 0.04555545747280121,
+          "norm": 7.580044269561768,
+          "gradient_norm": 0.60550856590271
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 8.0,
+          "linear": 0.18386510014533997,
+          "norm": 9.199645042419434,
+          "gradient_norm": 0.60550856590271
+        },
+        {
+          "block": 14,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 7.875,
+          "linear": 0.08878573775291443,
+          "norm": 12.917717933654785,
+          "gradient_norm": 0.60550856590271
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 7.5,
+          "linear": 0.11594946682453156,
+          "norm": 7.580044269561768,
+          "gradient_norm": 0.6150152087211609
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 7.5,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.6150152087211609
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 7.5,
+          "linear": 0.13379299640655518,
+          "norm": 9.308808326721191,
+          "gradient_norm": 0.6150152087211609
+        },
+        {
+          "block": 14,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 7.5,
+          "linear": 0.03628753498196602,
+          "norm": 9.680364608764648,
+          "gradient_norm": 0.6150152087211609
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 8.0,
+          "linear": 0.0025311224162578583,
+          "norm": 9.199645042419434,
+          "gradient_norm": 0.5998046398162842
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 8.0,
+          "linear": -0.007739033550024033,
+          "norm": 9.308808326721191,
+          "gradient_norm": 0.5998046398162842
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 8.125,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.5998046398162842
+        },
+        {
+          "block": 14,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 8.0,
+          "linear": -0.0439811646938324,
+          "norm": 11.364246368408203,
+          "gradient_norm": 0.5998046398162842
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 7.125,
+          "linear": 0.17681670188903809,
+          "norm": 12.917717933654785,
+          "gradient_norm": 0.7538295388221741
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 7.0,
+          "linear": 0.05046123266220093,
+          "norm": 9.680364608764648,
+          "gradient_norm": 0.7538295388221741
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 7.125,
+          "linear": 0.17310896515846252,
+          "norm": 11.364246368408203,
+          "gradient_norm": 0.7538295388221741
+        },
+        {
+          "block": 14,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 7.125,
+          "linear": 0.0,
+          "norm": 0.0,
+          "gradient_norm": 0.7538295388221741
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 0,
+          "cross": 7.875
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 1,
+          "cross": 7.5
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 2,
+          "cross": 8.125
+        },
+        {
+          "block": 28,
+          "recipient": 0,
+          "donor": 3,
+          "cross": 7.125
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 0,
+          "cross": 7.875
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 1,
+          "cross": 7.5
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 2,
+          "cross": 8.125
+        },
+        {
+          "block": 28,
+          "recipient": 1,
+          "donor": 3,
+          "cross": 7.125
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 0,
+          "cross": 7.875
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 1,
+          "cross": 7.5
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 2,
+          "cross": 8.125
+        },
+        {
+          "block": 28,
+          "recipient": 2,
+          "donor": 3,
+          "cross": 7.125
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 0,
+          "cross": 7.875
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 1,
+          "cross": 7.5
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 2,
+          "cross": 8.125
+        },
+        {
+          "block": 28,
+          "recipient": 3,
+          "donor": 3,
+          "cross": 7.125
+        }
+      ]
+    }
+  ]
+}

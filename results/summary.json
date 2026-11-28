@@ -1,0 +1,256 @@
+{
+  "checkpoint": "8faed761d45a263340a0528343f099c05c9a4323",
+  "panels": {
+    "initial": {
+      "questions": 12,
+      "positive": 48,
+      "ties": 0,
+      "negative": 0,
+      "mixed": 0,
+      "self_controls": 96,
+      "max_self_error": 0.0,
+      "final_controls": 192,
+      "max_final_error": 0.0,
+      "blocks": {
+        "14": {
+          "edges": 144,
+          "median_abs": {
+            "intact_change": 0.625,
+            "site": 0.125,
+            "omitted": 0.5
+          },
+          "median_floor": 0.125,
+          "median_graph_max": 1.0,
+          "max_abs_omitted": 3.25
+        },
+        "28": {
+          "edges": 144,
+          "median_abs": {
+            "intact_change": 0.625,
+            "site": 0.625,
+            "omitted": 0.0
+          },
+          "median_floor": 0.0,
+          "median_graph_max": 0.0,
+          "max_abs_omitted": 0.0
+        }
+      }
+    },
+    "atomic": {
+      "questions": 12,
+      "positive": 21,
+      "ties": 1,
+      "negative": 26,
+      "mixed": 6,
+      "self_controls": 96,
+      "max_self_error": 0.0,
+      "final_controls": 192,
+      "max_final_error": 0.0,
+      "blocks": {
+        "14": {
+          "edges": 144,
+          "median_abs": {
+            "intact_change": 0.625,
+            "site": 0.125,
+            "omitted": 0.625
+          },
+          "median_floor": 0.125,
+          "median_graph_max": 1.1875,
+          "max_abs_omitted": 4.0
+        },
+        "28": {
+          "edges": 144,
+          "median_abs": {
+            "intact_change": 0.625,
+            "site": 0.625,
+            "omitted": 0.0
+          },
+          "median_floor": 0.0,
+          "median_graph_max": 0.0,
+          "max_abs_omitted": 0.0
+        }
+      }
+    }
+  },
+  "silver": {
+    "recipient": 1.25,
+    "donor": -0.5,
+    "crossed": 1.375,
+    "patch": 0.125,
+    "omitted": -1.875,
+    "midpoint_distances": [
+      9.614788835204244,
+      9.038073187103336
+    ]
+  },
+  "transfer": {
+    "budget": 3.25,
+    "strata": {
+      "valid": {
+        "questions": 11,
+        "margins": 22,
+        "covered": 22,
+        "signed": 0
+      },
+      "invalid": {
+        "questions": 1,
+        "margins": 2,
+        "covered": 1,
+        "signed": 0
+      },
+      "all": {
+        "questions": 12,
+        "margins": 24,
+        "covered": 23,
+        "signed": 0
+      }
+    },
+    "comparison": {
+      "round_trip": {
+        "max_error": 0.6704545454545454,
+        "mean_width": 5.642045454545454
+      },
+      "euclidean": {
+        "max_error": 0.7840909090909091,
+        "mean_width": 5.869318181818182
+      },
+      "uniform": {
+        "max_error": 0.7679924242424242,
+        "mean_width": 5.773674242424242
+      }
+    },
+    "incompatible": [
+      [
+        "molybdenum",
+        1,
+        4
+      ],
+      [
+        "molybdenum",
+        2,
+        4
+      ]
+    ]
+  },
+  "order": {
+    "replayed": 48,
+    "mixed": 6,
+    "swapped_mixed": 3,
+    "both": 3,
+    "opposite": 18,
+    "retained": 5,
+    "same_direction": 2,
+    "items": [
+      {
+        "subject": "yttrium",
+        "original": "++++",
+        "swapped": "++++"
+      },
+      {
+        "subject": "zirconium",
+        "original": "---+",
+        "swapped": "----"
+      },
+      {
+        "subject": "niobium",
+        "original": "++++",
+        "swapped": "++++"
+      },
+      {
+        "subject": "molybdenum",
+        "original": "---+",
+        "swapped": "+0--"
+      },
+      {
+        "subject": "technetium",
+        "original": "----",
+        "swapped": "----"
+      },
+      {
+        "subject": "ruthenium",
+        "original": "+--+",
+        "swapped": "++-+"
+      },
+      {
+        "subject": "rhodium",
+        "original": "----",
+        "swapped": "----"
+      },
+      {
+        "subject": "palladium",
+        "original": "-0+-",
+        "swapped": "++++"
+      },
+      {
+        "subject": "silver",
+        "original": "+-++",
+        "swapped": "++++"
+      },
+      {
+        "subject": "cadmium",
+        "original": "----",
+        "swapped": "----"
+      },
+      {
+        "subject": "indium",
+        "original": "+---",
+        "swapped": "-0++"
+      },
+      {
+        "subject": "tin",
+        "original": "++++",
+        "swapped": "0---"
+      }
+    ]
+  },
+  "ranking": {
+    "negative": 20,
+    "nontied": 35,
+    "ap": [
+      0.5383331594697278,
+      0.8913234804166544,
+      0.9061244465888428,
+      0.8976975215140899
+    ],
+    "bootstrap_seed": 1701,
+    "draws": 10000,
+    "valid": 10000,
+    "gains_over_anchor": [
+      [
+        -0.5386978517254535,
+        0.0,
+        0.0,
+        -0.023907441871151524
+      ],
+      [
+        -0.10291393695117293,
+        0.0,
+        0.07053728307511208,
+        0.050894554093567156
+      ]
+    ]
+  },
+  "theory_check": {
+    "seed": 1701,
+    "graphs": 50,
+    "vertices": 260,
+    "lp_solves": 780,
+    "atol": 1e-08
+  },
+  "reconstructed_diagnostics": {
+    "fp16": {
+      "prompts": 48,
+      "nonfinite": 48
+    },
+    "14": {
+      "controls": 48,
+      "changed": 29,
+      "max_self_error": 1.25
+    },
+    "28": {
+      "controls": 48,
+      "changed": 0,
+      "max_self_error": 0.0
+    }
+  }
+}

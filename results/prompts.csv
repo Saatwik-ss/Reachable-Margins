@@ -1,0 +1,385 @@
+panel,subject,relation,template,prompt,tokens,correct,correct_label,margin
+initial,Japan,capital,1,"What is the capital of Japan?
+A. Tokyo
+B. Osaka
+Answer:",17,Tokyo,A,5.625
+initial,Japan,capital,2,"Which city is the capital of Japan?
+A. Tokyo
+B. Osaka
+Answer:",18,Tokyo,A,6.25
+initial,Japan,capital,3,"Name the capital city of Japan.
+A. Tokyo
+B. Osaka
+Answer:",17,Tokyo,A,6.875
+initial,Japan,capital,4,"The capital city of Japan is which of the following?
+A. Tokyo
+B. Osaka
+Answer:",21,Tokyo,A,6.0
+initial,France,capital,1,"What is the capital of France?
+A. Lyon
+B. Paris
+Answer:",17,Paris,B,7.75
+initial,France,capital,2,"Which city is the capital of France?
+A. Lyon
+B. Paris
+Answer:",18,Paris,B,8.0
+initial,France,capital,3,"Name the capital city of France.
+A. Lyon
+B. Paris
+Answer:",17,Paris,B,7.875
+initial,France,capital,4,"The capital city of France is which of the following?
+A. Lyon
+B. Paris
+Answer:",21,Paris,B,7.75
+initial,Australia,capital,1,"What is the capital of Australia?
+A. Canberra
+B. Sydney
+Answer:",17,Canberra,A,2.75
+initial,Australia,capital,2,"Which city is the capital of Australia?
+A. Canberra
+B. Sydney
+Answer:",18,Canberra,A,2.75
+initial,Australia,capital,3,"Name the capital city of Australia.
+A. Canberra
+B. Sydney
+Answer:",17,Canberra,A,1.0
+initial,Australia,capital,4,"The capital city of Australia is which of the following?
+A. Canberra
+B. Sydney
+Answer:",21,Canberra,A,2.75
+initial,Brazil,capital,1,"What is the capital of Brazil?
+A. Rio de Janeiro
+B. Brasilia
+Answer:",20,Brasilia,B,5.625
+initial,Brazil,capital,2,"Which city is the capital of Brazil?
+A. Rio de Janeiro
+B. Brasilia
+Answer:",21,Brasilia,B,6.25
+initial,Brazil,capital,3,"Name the capital city of Brazil.
+A. Rio de Janeiro
+B. Brasilia
+Answer:",20,Brasilia,B,3.125
+initial,Brazil,capital,4,"The capital city of Brazil is which of the following?
+A. Rio de Janeiro
+B. Brasilia
+Answer:",24,Brasilia,B,4.25
+initial,Canada,capital,1,"What is the capital of Canada?
+A. Ottawa
+B. Toronto
+Answer:",17,Ottawa,A,3.5
+initial,Canada,capital,2,"Which city is the capital of Canada?
+A. Ottawa
+B. Toronto
+Answer:",18,Ottawa,A,3.75
+initial,Canada,capital,3,"Name the capital city of Canada.
+A. Ottawa
+B. Toronto
+Answer:",17,Ottawa,A,4.125
+initial,Canada,capital,4,"The capital city of Canada is which of the following?
+A. Ottawa
+B. Toronto
+Answer:",21,Ottawa,A,3.5
+initial,Italy,capital,1,"What is the capital of Italy?
+A. Milan
+B. Rome
+Answer:",17,Rome,B,6.75
+initial,Italy,capital,2,"Which city is the capital of Italy?
+A. Milan
+B. Rome
+Answer:",18,Rome,B,7.625
+initial,Italy,capital,3,"Name the capital city of Italy.
+A. Milan
+B. Rome
+Answer:",17,Rome,B,7.375
+initial,Italy,capital,4,"The capital city of Italy is which of the following?
+A. Milan
+B. Rome
+Answer:",21,Rome,B,7.25
+initial,gold,symbol,1,"What is the chemical symbol for gold?
+A. Au
+B. Ag
+Answer:",18,Au,A,6.25
+initial,gold,symbol,2,"Which symbol denotes the element gold?
+A. Au
+B. Ag
+Answer:",17,Au,A,5.125
+initial,gold,symbol,3,"Name the chemical symbol of gold.
+A. Au
+B. Ag
+Answer:",17,Au,A,7.625
+initial,gold,symbol,4,"The element gold has which of the following symbols?
+A. Au
+B. Ag
+Answer:",20,Au,A,5.5
+initial,sodium,symbol,1,"What is the chemical symbol for sodium?
+A. K
+B. Na
+Answer:",18,Na,B,8.25
+initial,sodium,symbol,2,"Which symbol denotes the element sodium?
+A. K
+B. Na
+Answer:",17,Na,B,7.625
+initial,sodium,symbol,3,"Name the chemical symbol of sodium.
+A. K
+B. Na
+Answer:",17,Na,B,8.625
+initial,sodium,symbol,4,"The element sodium has which of the following symbols?
+A. K
+B. Na
+Answer:",20,Na,B,7.125
+initial,silver,symbol,1,"What is the chemical symbol for silver?
+A. Ag
+B. Au
+Answer:",18,Ag,A,6.25
+initial,silver,symbol,2,"Which symbol denotes the element silver?
+A. Ag
+B. Au
+Answer:",17,Ag,A,5.75
+initial,silver,symbol,3,"Name the chemical symbol of silver.
+A. Ag
+B. Au
+Answer:",17,Ag,A,7.25
+initial,silver,symbol,4,"The element silver has which of the following symbols?
+A. Ag
+B. Au
+Answer:",20,Ag,A,5.75
+initial,iron,symbol,1,"What is the chemical symbol for iron?
+A. Ir
+B. Fe
+Answer:",18,Fe,B,8.5
+initial,iron,symbol,2,"Which symbol denotes the element iron?
+A. Ir
+B. Fe
+Answer:",17,Fe,B,8.125
+initial,iron,symbol,3,"Name the chemical symbol of iron.
+A. Ir
+B. Fe
+Answer:",17,Fe,B,8.5
+initial,iron,symbol,4,"The element iron has which of the following symbols?
+A. Ir
+B. Fe
+Answer:",20,Fe,B,7.75
+initial,lead,symbol,1,"What is the chemical symbol for lead?
+A. Pb
+B. Sn
+Answer:",18,Pb,A,6.375
+initial,lead,symbol,2,"Which symbol denotes the element lead?
+A. Pb
+B. Sn
+Answer:",17,Pb,A,5.875
+initial,lead,symbol,3,"Name the chemical symbol of lead.
+A. Pb
+B. Sn
+Answer:",17,Pb,A,7.125
+initial,lead,symbol,4,"The element lead has which of the following symbols?
+A. Pb
+B. Sn
+Answer:",20,Pb,A,6.375
+initial,potassium,symbol,1,"What is the chemical symbol for potassium?
+A. P
+B. K
+Answer:",18,K,B,7.875
+initial,potassium,symbol,2,"Which symbol denotes the element potassium?
+A. P
+B. K
+Answer:",17,K,B,7.5
+initial,potassium,symbol,3,"Name the chemical symbol of potassium.
+A. P
+B. K
+Answer:",17,K,B,8.125
+initial,potassium,symbol,4,"The element potassium has which of the following symbols?
+A. P
+B. K
+Answer:",20,K,B,7.125
+atomic,yttrium,atomic,1,"What is the atomic number of yttrium?
+A. 39
+B. 40
+Answer:",24,39,A,1.5
+atomic,yttrium,atomic,2,"Which atomic number belongs to yttrium?
+A. 39
+B. 40
+Answer:",23,39,A,1.625
+atomic,yttrium,atomic,3,"Give the atomic number of yttrium.
+A. 39
+B. 40
+Answer:",23,39,A,1.125
+atomic,yttrium,atomic,4,"The element yttrium has which atomic number?
+A. 39
+B. 40
+Answer:",24,39,A,1.125
+atomic,zirconium,atomic,1,"What is the atomic number of zirconium?
+A. 41
+B. 40
+Answer:",24,40,B,-0.5
+atomic,zirconium,atomic,2,"Which atomic number belongs to zirconium?
+A. 41
+B. 40
+Answer:",23,40,B,-0.25
+atomic,zirconium,atomic,3,"Give the atomic number of zirconium.
+A. 41
+B. 40
+Answer:",23,40,B,-0.25
+atomic,zirconium,atomic,4,"The element zirconium has which atomic number?
+A. 41
+B. 40
+Answer:",24,40,B,0.375
+atomic,niobium,atomic,1,"What is the atomic number of niobium?
+A. 41
+B. 42
+Answer:",24,41,A,1.875
+atomic,niobium,atomic,2,"Which atomic number belongs to niobium?
+A. 41
+B. 42
+Answer:",23,41,A,1.875
+atomic,niobium,atomic,3,"Give the atomic number of niobium.
+A. 41
+B. 42
+Answer:",23,41,A,1.125
+atomic,niobium,atomic,4,"The element niobium has which atomic number?
+A. 41
+B. 42
+Answer:",24,41,A,1.0
+atomic,molybdenum,atomic,1,"What is the atomic number of molybdenum?
+A. 43
+B. 42
+Answer:",26,42,B,-1.0
+atomic,molybdenum,atomic,2,"Which atomic number belongs to molybdenum?
+A. 43
+B. 42
+Answer:",25,42,B,-1.375
+atomic,molybdenum,atomic,3,"Give the atomic number of molybdenum.
+A. 43
+B. 42
+Answer:",25,42,B,-0.375
+atomic,molybdenum,atomic,4,"The element molybdenum has which atomic number?
+A. 43
+B. 42
+Answer:",26,42,B,2.375
+atomic,technetium,atomic,1,"What is the atomic number of technetium?
+A. 43
+B. 44
+Answer:",24,43,A,-0.5
+atomic,technetium,atomic,2,"Which atomic number belongs to technetium?
+A. 43
+B. 44
+Answer:",23,43,A,-0.375
+atomic,technetium,atomic,3,"Give the atomic number of technetium.
+A. 43
+B. 44
+Answer:",23,43,A,-1.125
+atomic,technetium,atomic,4,"The element technetium has which atomic number?
+A. 43
+B. 44
+Answer:",24,43,A,-0.75
+atomic,ruthenium,atomic,1,"What is the atomic number of ruthenium?
+A. 45
+B. 44
+Answer:",24,44,B,0.375
+atomic,ruthenium,atomic,2,"Which atomic number belongs to ruthenium?
+A. 45
+B. 44
+Answer:",23,44,B,-1.0
+atomic,ruthenium,atomic,3,"Give the atomic number of ruthenium.
+A. 45
+B. 44
+Answer:",23,44,B,-0.25
+atomic,ruthenium,atomic,4,"The element ruthenium has which atomic number?
+A. 45
+B. 44
+Answer:",24,44,B,0.75
+atomic,rhodium,atomic,1,"What is the atomic number of rhodium?
+A. 45
+B. 46
+Answer:",23,45,A,-1.5
+atomic,rhodium,atomic,2,"Which atomic number belongs to rhodium?
+A. 45
+B. 46
+Answer:",22,45,A,-1.5
+atomic,rhodium,atomic,3,"Give the atomic number of rhodium.
+A. 45
+B. 46
+Answer:",22,45,A,-2.0
+atomic,rhodium,atomic,4,"The element rhodium has which atomic number?
+A. 45
+B. 46
+Answer:",23,45,A,-2.0
+atomic,palladium,atomic,1,"What is the atomic number of palladium?
+A. 47
+B. 46
+Answer:",23,46,B,-0.125
+atomic,palladium,atomic,2,"Which atomic number belongs to palladium?
+A. 47
+B. 46
+Answer:",22,46,B,0.0
+atomic,palladium,atomic,3,"Give the atomic number of palladium.
+A. 47
+B. 46
+Answer:",22,46,B,0.75
+atomic,palladium,atomic,4,"The element palladium has which atomic number?
+A. 47
+B. 46
+Answer:",23,46,B,-0.25
+atomic,silver,atomic,1,"What is the atomic number of silver?
+A. 47
+B. 48
+Answer:",22,47,A,1.25
+atomic,silver,atomic,2,"Which atomic number belongs to silver?
+A. 47
+B. 48
+Answer:",21,47,A,-0.5
+atomic,silver,atomic,3,"Give the atomic number of silver.
+A. 47
+B. 48
+Answer:",21,47,A,0.375
+atomic,silver,atomic,4,"The element silver has which atomic number?
+A. 47
+B. 48
+Answer:",22,47,A,0.625
+atomic,cadmium,atomic,1,"What is the atomic number of cadmium?
+A. 49
+B. 48
+Answer:",23,48,B,-1.875
+atomic,cadmium,atomic,2,"Which atomic number belongs to cadmium?
+A. 49
+B. 48
+Answer:",22,48,B,-1.125
+atomic,cadmium,atomic,3,"Give the atomic number of cadmium.
+A. 49
+B. 48
+Answer:",22,48,B,-1.375
+atomic,cadmium,atomic,4,"The element cadmium has which atomic number?
+A. 49
+B. 48
+Answer:",23,48,B,-2.5
+atomic,indium,atomic,1,"What is the atomic number of indium?
+A. 49
+B. 50
+Answer:",23,49,A,0.125
+atomic,indium,atomic,2,"Which atomic number belongs to indium?
+A. 49
+B. 50
+Answer:",22,49,A,-1.5
+atomic,indium,atomic,3,"Give the atomic number of indium.
+A. 49
+B. 50
+Answer:",22,49,A,-0.625
+atomic,indium,atomic,4,"The element indium has which atomic number?
+A. 49
+B. 50
+Answer:",23,49,A,-0.375
+atomic,tin,atomic,1,"What is the atomic number of tin?
+A. 51
+B. 50
+Answer:",22,50,B,0.875
+atomic,tin,atomic,2,"Which atomic number belongs to tin?
+A. 51
+B. 50
+Answer:",21,50,B,1.875
+atomic,tin,atomic,3,"Give the atomic number of tin.
+A. 51
+B. 50
+Answer:",21,50,B,1.125
+atomic,tin,atomic,4,"The element tin has which atomic number?
+A. 51
+B. 50
+Answer:",22,50,B,0.75

@@ -1,0 +1,338 @@
+[
+  {
+    "subject": "yttrium",
+    "template": 1,
+    "prompt": "What is the atomic number of yttrium?\nA. 40\nB. 39\nAnswer:",
+    "original": 1.5,
+    "swapped": 1.625
+  },
+  {
+    "subject": "yttrium",
+    "template": 2,
+    "prompt": "Which atomic number belongs to yttrium?\nA. 40\nB. 39\nAnswer:",
+    "original": 1.625,
+    "swapped": 3.5
+  },
+  {
+    "subject": "yttrium",
+    "template": 3,
+    "prompt": "Give the atomic number of yttrium.\nA. 40\nB. 39\nAnswer:",
+    "original": 1.125,
+    "swapped": 2.0
+  },
+  {
+    "subject": "yttrium",
+    "template": 4,
+    "prompt": "The element yttrium has which atomic number?\nA. 40\nB. 39\nAnswer:",
+    "original": 1.125,
+    "swapped": 1.5
+  },
+  {
+    "subject": "zirconium",
+    "template": 1,
+    "prompt": "What is the atomic number of zirconium?\nA. 40\nB. 41\nAnswer:",
+    "original": -0.5,
+    "swapped": -1.25
+  },
+  {
+    "subject": "zirconium",
+    "template": 2,
+    "prompt": "Which atomic number belongs to zirconium?\nA. 40\nB. 41\nAnswer:",
+    "original": -0.25,
+    "swapped": -1.375
+  },
+  {
+    "subject": "zirconium",
+    "template": 3,
+    "prompt": "Give the atomic number of zirconium.\nA. 40\nB. 41\nAnswer:",
+    "original": -0.25,
+    "swapped": -2.5
+  },
+  {
+    "subject": "zirconium",
+    "template": 4,
+    "prompt": "The element zirconium has which atomic number?\nA. 40\nB. 41\nAnswer:",
+    "original": 0.375,
+    "swapped": -1.0
+  },
+  {
+    "subject": "niobium",
+    "template": 1,
+    "prompt": "What is the atomic number of niobium?\nA. 42\nB. 41\nAnswer:",
+    "original": 1.875,
+    "swapped": 1.25
+  },
+  {
+    "subject": "niobium",
+    "template": 2,
+    "prompt": "Which atomic number belongs to niobium?\nA. 42\nB. 41\nAnswer:",
+    "original": 1.875,
+    "swapped": 1.125
+  },
+  {
+    "subject": "niobium",
+    "template": 3,
+    "prompt": "Give the atomic number of niobium.\nA. 42\nB. 41\nAnswer:",
+    "original": 1.125,
+    "swapped": 3.0
+  },
+  {
+    "subject": "niobium",
+    "template": 4,
+    "prompt": "The element niobium has which atomic number?\nA. 42\nB. 41\nAnswer:",
+    "original": 1.0,
+    "swapped": 2.0
+  },
+  {
+    "subject": "molybdenum",
+    "template": 1,
+    "prompt": "What is the atomic number of molybdenum?\nA. 42\nB. 43\nAnswer:",
+    "original": -1.0,
+    "swapped": 0.25
+  },
+  {
+    "subject": "molybdenum",
+    "template": 2,
+    "prompt": "Which atomic number belongs to molybdenum?\nA. 42\nB. 43\nAnswer:",
+    "original": -1.375,
+    "swapped": 0.0
+  },
+  {
+    "subject": "molybdenum",
+    "template": 3,
+    "prompt": "Give the atomic number of molybdenum.\nA. 42\nB. 43\nAnswer:",
+    "original": -0.375,
+    "swapped": -0.375
+  },
+  {
+    "subject": "molybdenum",
+    "template": 4,
+    "prompt": "The element molybdenum has which atomic number?\nA. 42\nB. 43\nAnswer:",
+    "original": 2.375,
+    "swapped": -2.0
+  },
+  {
+    "subject": "technetium",
+    "template": 1,
+    "prompt": "What is the atomic number of technetium?\nA. 44\nB. 43\nAnswer:",
+    "original": -0.5,
+    "swapped": -0.125
+  },
+  {
+    "subject": "technetium",
+    "template": 2,
+    "prompt": "Which atomic number belongs to technetium?\nA. 44\nB. 43\nAnswer:",
+    "original": -0.375,
+    "swapped": -0.125
+  },
+  {
+    "subject": "technetium",
+    "template": 3,
+    "prompt": "Give the atomic number of technetium.\nA. 44\nB. 43\nAnswer:",
+    "original": -1.125,
+    "swapped": -0.125
+  },
+  {
+    "subject": "technetium",
+    "template": 4,
+    "prompt": "The element technetium has which atomic number?\nA. 44\nB. 43\nAnswer:",
+    "original": -0.75,
+    "swapped": -0.625
+  },
+  {
+    "subject": "ruthenium",
+    "template": 1,
+    "prompt": "What is the atomic number of ruthenium?\nA. 44\nB. 45\nAnswer:",
+    "original": 0.375,
+    "swapped": 0.625
+  },
+  {
+    "subject": "ruthenium",
+    "template": 2,
+    "prompt": "Which atomic number belongs to ruthenium?\nA. 44\nB. 45\nAnswer:",
+    "original": -1.0,
+    "swapped": 0.125
+  },
+  {
+    "subject": "ruthenium",
+    "template": 3,
+    "prompt": "Give the atomic number of ruthenium.\nA. 44\nB. 45\nAnswer:",
+    "original": -0.25,
+    "swapped": -0.375
+  },
+  {
+    "subject": "ruthenium",
+    "template": 4,
+    "prompt": "The element ruthenium has which atomic number?\nA. 44\nB. 45\nAnswer:",
+    "original": 0.75,
+    "swapped": 0.625
+  },
+  {
+    "subject": "rhodium",
+    "template": 1,
+    "prompt": "What is the atomic number of rhodium?\nA. 46\nB. 45\nAnswer:",
+    "original": -1.5,
+    "swapped": -2.625
+  },
+  {
+    "subject": "rhodium",
+    "template": 2,
+    "prompt": "Which atomic number belongs to rhodium?\nA. 46\nB. 45\nAnswer:",
+    "original": -1.5,
+    "swapped": -2.125
+  },
+  {
+    "subject": "rhodium",
+    "template": 3,
+    "prompt": "Give the atomic number of rhodium.\nA. 46\nB. 45\nAnswer:",
+    "original": -2.0,
+    "swapped": -2.5
+  },
+  {
+    "subject": "rhodium",
+    "template": 4,
+    "prompt": "The element rhodium has which atomic number?\nA. 46\nB. 45\nAnswer:",
+    "original": -2.0,
+    "swapped": -2.25
+  },
+  {
+    "subject": "palladium",
+    "template": 1,
+    "prompt": "What is the atomic number of palladium?\nA. 46\nB. 47\nAnswer:",
+    "original": -0.125,
+    "swapped": 1.0
+  },
+  {
+    "subject": "palladium",
+    "template": 2,
+    "prompt": "Which atomic number belongs to palladium?\nA. 46\nB. 47\nAnswer:",
+    "original": 0.0,
+    "swapped": 0.75
+  },
+  {
+    "subject": "palladium",
+    "template": 3,
+    "prompt": "Give the atomic number of palladium.\nA. 46\nB. 47\nAnswer:",
+    "original": 0.75,
+    "swapped": 0.125
+  },
+  {
+    "subject": "palladium",
+    "template": 4,
+    "prompt": "The element palladium has which atomic number?\nA. 46\nB. 47\nAnswer:",
+    "original": -0.25,
+    "swapped": 0.5
+  },
+  {
+    "subject": "silver",
+    "template": 1,
+    "prompt": "What is the atomic number of silver?\nA. 48\nB. 47\nAnswer:",
+    "original": 1.25,
+    "swapped": 2.875
+  },
+  {
+    "subject": "silver",
+    "template": 2,
+    "prompt": "Which atomic number belongs to silver?\nA. 48\nB. 47\nAnswer:",
+    "original": -0.5,
+    "swapped": 1.875
+  },
+  {
+    "subject": "silver",
+    "template": 3,
+    "prompt": "Give the atomic number of silver.\nA. 48\nB. 47\nAnswer:",
+    "original": 0.375,
+    "swapped": 2.125
+  },
+  {
+    "subject": "silver",
+    "template": 4,
+    "prompt": "The element silver has which atomic number?\nA. 48\nB. 47\nAnswer:",
+    "original": 0.625,
+    "swapped": 1.125
+  },
+  {
+    "subject": "cadmium",
+    "template": 1,
+    "prompt": "What is the atomic number of cadmium?\nA. 48\nB. 49\nAnswer:",
+    "original": -1.875,
+    "swapped": -1.75
+  },
+  {
+    "subject": "cadmium",
+    "template": 2,
+    "prompt": "Which atomic number belongs to cadmium?\nA. 48\nB. 49\nAnswer:",
+    "original": -1.125,
+    "swapped": -1.5
+  },
+  {
+    "subject": "cadmium",
+    "template": 3,
+    "prompt": "Give the atomic number of cadmium.\nA. 48\nB. 49\nAnswer:",
+    "original": -1.375,
+    "swapped": -0.5
+  },
+  {
+    "subject": "cadmium",
+    "template": 4,
+    "prompt": "The element cadmium has which atomic number?\nA. 48\nB. 49\nAnswer:",
+    "original": -2.5,
+    "swapped": -2.625
+  },
+  {
+    "subject": "indium",
+    "template": 1,
+    "prompt": "What is the atomic number of indium?\nA. 50\nB. 49\nAnswer:",
+    "original": 0.125,
+    "swapped": -0.375
+  },
+  {
+    "subject": "indium",
+    "template": 2,
+    "prompt": "Which atomic number belongs to indium?\nA. 50\nB. 49\nAnswer:",
+    "original": -1.5,
+    "swapped": 0.0
+  },
+  {
+    "subject": "indium",
+    "template": 3,
+    "prompt": "Give the atomic number of indium.\nA. 50\nB. 49\nAnswer:",
+    "original": -0.625,
+    "swapped": 1.0
+  },
+  {
+    "subject": "indium",
+    "template": 4,
+    "prompt": "The element indium has which atomic number?\nA. 50\nB. 49\nAnswer:",
+    "original": -0.375,
+    "swapped": 0.25
+  },
+  {
+    "subject": "tin",
+    "template": 1,
+    "prompt": "What is the atomic number of tin?\nA. 50\nB. 51\nAnswer:",
+    "original": 0.875,
+    "swapped": 0.0
+  },
+  {
+    "subject": "tin",
+    "template": 2,
+    "prompt": "Which atomic number belongs to tin?\nA. 50\nB. 51\nAnswer:",
+    "original": 1.875,
+    "swapped": -0.375
+  },
+  {
+    "subject": "tin",
+    "template": 3,
+    "prompt": "Give the atomic number of tin.\nA. 50\nB. 51\nAnswer:",
+    "original": 1.125,
+    "swapped": -1.125
+  },
+  {
+    "subject": "tin",
+    "template": 4,
+    "prompt": "The element tin has which atomic number?\nA. 50\nB. 51\nAnswer:",
+    "original": 0.75,
+    "swapped": -0.375
+  }
+]
